@@ -1,7 +1,7 @@
 {
   "id": "Q123124042",
-  "checked_at": "2026-11-27T13:06:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.hirosaki-moca.jp/",
@@ -53,20 +53,34 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-11-16",
-      "to": "2026-11-24",
-      "reason": "展示替え"
-    },
-    {
       "from": "2026-11-30",
       "to": "2026-12-03",
       "reason": "展示替え"
+    },
+    {
+      "from": "2026-12-26",
+      "to": "2027-01-01",
+      "reason": "年末年始"
+    },
+    {
+      "from": "2027-02-24",
+      "to": "2027-02-24",
+      "reason": null
+    },
+    {
+      "from": "2027-05-06",
+      "to": "2027-05-06",
+      "reason": null
     }
   ],
-  "special_openings": [],
+  "special_openings": [
+    {"date": "2027-04-13", "note": "火曜だが開館"},
+    {"date": "2027-04-20", "note": "火曜だが開館"},
+    {"date": "2027-04-27", "note": "火曜だが開館"}
+  ],
   "exhibitions": [
     {
-      "title": "大正⇆令和アヴァンギャルド",
+      "title": "大正⇄令和アヴァンギャルド展",
       "start": "2026-12-04",
       "end": "2027-05-16",
       "url": "https://www.hirosaki-moca.jp/exhibitions/avant-garde/",
@@ -89,19 +103,7 @@
     }
   ],
   "adult_price": 1600,
-  "free_days": [
-    {
-      "from": "2026-11-25",
-      "to": "2026-11-29",
-      "scope": "partial",
-      "targets": [
-        "奈良美智《A to Z Memorial Dog》",
-        "オトニエル《エデンの結び目》"
-      ],
-      "reason": "展示替え期間中の屋外作品・ライブラリー無料開放",
-      "source_url": "https://www.hirosaki-moca.jp/news/15616/"
-    }
-  ],
+  "free_days": [],
   "free_rules": [],
   "access": [
     {
@@ -121,6 +123,6 @@
   ],
   "highlights": "旧サッポロビール工場のレンガ倉庫を改修した、青森・弘前初の現代美術館。2020年開館で、煉瓦造りの歴史的建築を生かした独特の展示空間が特徴。風間サチコをはじめ国内外の現代作家を紹介する企画展と、地域の記憶に根ざしたコレクション展を年2期構成で開催する。",
   "closed_between_exhibitions": false,
-  "notes": "年末年始の休館日は公式サイトに具体的な日付の記載がなかったため special_closures には入れていない。 2026-10-30 light: 変化なし。 2026-11-13 light: 展示替え 11/16-12/3 のうち 11/25-29 は展覧会を観覧できず作品2点・ライブラリーのみ無料で開く（special_closures には入れず、11/25-29 は開館扱い）。展示替えのため展覧会の観覧は 12/4 から。 2026-11-20 full: 変化なし（展示替え中、12/4から新展覧会）。年末年始の日付は公式に記載なし。",
+  "notes": "2026-12-04 light: 展覧会ページで休館日（12/26〜1/1、2/24、5/6。火曜休館だが 2/23・4/13・4/20・4/27・5/4 は開館）を確認し反映。展覧会の公式表記は「大正⇄令和アヴァンギャルド展」。 2026-10-30 light: 変化なし。 2026-11-13 light: 展示替え 11/16-12/3 のうち 11/25-29 は展覧会を観覧できず作品2点・ライブラリーのみ無料で開く（special_closures には入れず、11/25-29 は開館扱い）。展示替えのため展覧会の観覧は 12/4 から。 2026-11-20 full: 変化なし（展示替え中、12/4から新展覧会）。年末年始の日付は公式に記載なし。",
   "confidence": "high"
 }

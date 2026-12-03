@@ -1,7 +1,7 @@
 {
   "id": "Q11426772",
-  "checked_at": "2026-11-27T13:03:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://pref.spec.ed.jp/momas/",
@@ -9,7 +9,7 @@
   "source_urls": [
     "https://pref.spec.ed.jp/momas/",
     "https://pref.spec.ed.jp/momas/利用案内---交通案内",
-    "https://pref.spec.ed.jp/momas/2026momas02",
+    "https://pref.spec.ed.jp/momas/2026momas03",
     "https://pref.spec.ed.jp/momas/2026uchima"
   ],
   "regular_hours": [
@@ -33,17 +33,23 @@
     "mon"
   ],
   "holiday_rule": "open",
-  "special_closures": [],
+  "special_closures": [
+    {
+      "from": "2026-12-29",
+      "to": "2027-01-03",
+      "reason": "年末年始"
+    }
+  ],
   "special_openings": [],
   "exhibitions": [
     {
       "title": "MOMASコレクション",
-      "start": "2026-09-05",
-      "end": "2026-11-29",
-      "url": "https://pref.spec.ed.jp/momas/2026momas02",
+      "start": "2026-12-05",
+      "end": "2027-02-28",
+      "url": "https://pref.spec.ed.jp/momas/2026momas03",
       "kind": "collection",
-      "summary": "シャガールほか所蔵名品を紹介。特集「堀浩哉：ゼロからの実践」で1960年代末〜2000年頃の制作軌跡をたどる",
-      "recommend": "シャガールをはじめとするコレクションの名品と、日本の前衛芸術を牽引した堀浩哉の半世紀にわたる実践を一度に楽しめる",
+      "summary": "モネ没後100年にちなみ《積みわら》を起点に光を描いた作品を紹介。近代日本画の四季の自然美も展示",
+      "recommend": "モネの没後100年に合わせ、《積みわら》を起点に近代絵画から現代美術まで光の移ろいを捉えた作品をたどる。大熊家コレクションの日本画で雪月風花も味わえる。",
       "admission": "一般 200円",
       "adult_price": 200
     },
@@ -70,7 +76,7 @@
       "walk_min": 3
     }
   ],
-  "notes": "休館日は「月曜日（祝日または県民の日の場合は開館）」に加え「年末年始、メンテナンス日」。具体的な年末年始・メンテナンス日の日付は公式サイトに記載が見当たらず未確認のため special_closures には入れていない。専用駐車場はなく、提携駐車場「タイムズ埼玉県立近代美術館東」で割引あり。 2026-10-23 light確認: MOMASコレクション・内間安瑆・俊子展とも変更なし。 2026-10-30 light確認: MOMASコレクション・内間安瑆・俊子展とも変更なし。 2026-11-07 light確認: 展示とも変更なし。 2026-11-13 light確認: 展示とも変更なし。11/14県民の日はMOMASコレクション無料。 11/20 light確認: 変更なし。 11/27 light確認: 変更なし。",
+  "notes": "休館日は「月曜日（祝日または県民の日の場合は開館）」に加え「年末年始、メンテナンス日」。具体的な年末年始・メンテナンス日の日付は公式サイトに記載が見当たらず未確認のため special_closures には入れていない。専用駐車場はなく、提携駐車場「タイムズ埼玉県立近代美術館東」で割引あり。 2026-10-23 light確認: MOMASコレクション・内間安瑆・俊子展とも変更なし。 2026-10-30 light確認: MOMASコレクション・内間安瑆・俊子展とも変更なし。 2026-11-07 light確認: 展示とも変更なし。 2026-11-13 light確認: 展示とも変更なし。11/14県民の日はMOMASコレクション無料。 11/20 light確認: 変更なし。 11/27 light確認: 変更なし。 12/04 full: 前期MOMASコレクションは11/29閉幕。新しいMOMASコレクション（12/5〜2/28）を追加。展覧会ページで年末年始休室12/29〜1/3・1/11（月）は開館と確認し special_closures に反映。",
   "confidence": "high",
   "free_days": [
     {

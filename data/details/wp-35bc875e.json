@@ -1,6 +1,6 @@
 {
   "id": "wp-35bc875e",
-  "checked_at": "2026-11-27T13:15:00+09:00",
+  "checked_at": "2026-12-04T06:15:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -32,67 +32,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "第5回 スパイラル展",
-      "start": "2026-11-24",
-      "end": "2026-11-29",
-      "url": "https://www.enokojima-art.jp/event/16709/",
-      "kind": "other",
-      "summary": "螺旋美術協会によるグループ展",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "11:00", "close": "18:00"},
-        {"days": ["sun"], "open": "11:00", "close": "16:00", "from": "2026-11-29", "to": "2026-11-29"}
-      ]
-    },
-    {
-      "title": "color : full ～11色で紡ぐ私たちの感情スペクトル～",
-      "start": "2026-11-24",
-      "end": "2026-11-29",
-      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
-      "kind": "other",
-      "summary": "関西camellによる展示（Room 2）",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri"], "open": "15:00", "close": "20:00"},
-        {"days": ["sat"], "open": "10:00", "close": "20:00"},
-        {"days": ["sun"], "open": "10:00", "close": "16:00"}
-      ]
-    },
-    {
-      "title": "harumi 個展 モモジロー展「Re::mind 2」- Wintering Memories – あの冬の日のこと、思い出しませんか。",
-      "start": "2026-11-24",
-      "end": "2026-11-29",
-      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
-      "kind": "other",
-      "summary": "工忠晴美の個展（Room 3）",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "11:00", "close": "19:00"},
-        {"days": ["sun"], "open": "11:00", "close": "15:30", "from": "2026-11-29", "to": "2026-11-29"}
-      ]
-    },
-    {
-      "title": "匠辛・レザーカービング日中芸術交流展",
-      "start": "2026-11-24",
-      "end": "2026-11-29",
-      "url": "https://www.enokojima-art.jp/event/17005/",
-      "kind": "other",
-      "summary": "レザーカービングの日中芸術交流展",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "10:00", "close": "18:00"},
-        {"days": ["sun"], "open": "10:00", "close": "16:00", "from": "2026-11-29", "to": "2026-11-29"}
-      ]
-    },
     {
       "title": "第25回 国画会大阪作家展",
       "start": "2026-12-01",
@@ -229,6 +168,21 @@
       ]
     },
     {
+      "title": "SEKAI+1",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
+      "kind": "other",
+      "summary": "貸ギャラリーの展示（Room 3）",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null,
+      "hours": [
+        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "10:00", "close": "20:00"},
+        {"days": ["sun"], "open": "10:00", "close": "16:00", "from": "2026-12-27", "to": "2026-12-27"}
+      ]
+    },
+    {
       "title": "大阪教育大学 学校教育教員養成課程 美術教育コース 卒業制作展 2027",
       "start": "2027-02-09",
       "end": "2027-02-14",
@@ -258,6 +212,6 @@
   ],
   "highlights": "展覧会やイベント、ワークショップを通じてアートやデザインの力で社会の課題に向き合う大阪府の文化施設。展示室のほか音響ルームやライブラリーを備え、親子向けの講座なども開かれる。入館は無料。",
   "closed_between_exhibitions": false,
-  "notes": "開館時間 10:00-21:00 は施設全体。ギャラリー（Room1〜4）は催しごとに時間が異なる。祝日の扱いは公式に明記なし。2027年7月〜2028年2月に大規模修繕工事の予定（長期休館の予定なし）。貸ギャラリーの展示は開催予定表（rental-enoco/schedule）から 2027-02 までを登録。観覧料は各ページに記載なし（未確認）。4階ライブラリー閉鎖期間のお知らせ（11/15付）あり、館自体の休館ではない。2026-11-27 full: 年末年始休館12/29-1/3をトップで再確認。",
+  "notes": "開館時間 10:00-21:00 は施設全体。ギャラリー（Room1〜4）は催しごとに時間が異なる。祝日の扱いは公式に明記なし。2027年7月〜2028年2月に大規模修繕工事の予定（長期休館の予定なし）。貸ギャラリーの展示は開催予定表（rental-enoco/schedule）から 2027-02 までを登録。観覧料は各ページに記載なし（未確認）。4階ライブラリー閉鎖期間のお知らせ（11/15付）あり、館自体の休館ではない。2026-11-27 full: 年末年始休館12/29-1/3をトップで再確認。2026-12-04 full: 終了した11/24-29の展示を削除、SEKAI+1（12/22-27）を追加。開催予定表で12/27は最終日16:00まで。",
   "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
   "id": "Q11374199",
-  "checked_at": "2026-11-27T13:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.kyocera.co.jp/company/csr/facility/gallery/",
@@ -9,6 +9,7 @@
   "source_urls": [
     "https://www.kyocera.co.jp/company/csr/facility/gallery/",
     "https://www.kyocera.co.jp/company/csr/facility/gallery/exhibition/",
+    "https://www.kyocera.co.jp/company/csr/facility/gallery/guide/",
     "https://www.kyocera.co.jp/company/csr/facility/gallery/guide/calendar/"
   ],
   "regular_hours": [
@@ -31,56 +32,7 @@
   "closed_nth_weekdays": [],
   "holiday_rule": "closed",
   "special_closures": [],
-  "special_openings": [
-    {
-      "date": "2026-10-17",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-10-24",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-10-31",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-11-03",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-11-07",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-11-14",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-11-21",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    },
-    {
-      "date": "2026-11-28",
-      "open": "10:00",
-      "close": "17:00",
-      "note": "秋季特別展開催中（休館は日曜と11/23のみ）"
-    }
-  ],
+  "special_openings": [],
   "exhibitions": [
     {
       "title": "常設展示（ピカソ銅版画347シリーズ、現代日本画ほか）",
@@ -92,23 +44,6 @@
       "recommend": null,
       "admission": "無料",
       "adult_price": 0
-    },
-    {
-      "title": "2026年秋季特別展 トラバース：ピカソ「347シリーズ」と現代作家たち",
-      "start": "2026-10-16",
-      "end": "2026-11-28",
-      "url": "https://www.kyocera.co.jp/company/csr/facility/gallery/exhibition/",
-      "kind": "special",
-      "summary": "ピカソの347シリーズと現代作家の作品約70点を展示",
-      "recommend": null,
-      "admission": "無料",
-      "adult_price": 0,
-      "closed_weekdays": [
-        "sun"
-      ],
-      "closed_dates": [
-        "2026-11-23"
-      ]
     }
   ],
   "adult_price": 0,
@@ -117,6 +52,6 @@
   "access": [],
   "highlights": "京セラ本社ビル1階にある、入館無料のギャラリー。ピカソ銅版画347シリーズを核に、現代日本画・洋画・彫刻、中国清代の乾隆ガラス、ファインセラミック茶器などの収蔵品を展示する。",
   "closed_between_exhibitions": false,
-  "notes": "通常は土日祝・特別休館日が休館（特別休館日は変更の場合あり）。秋季特別展期間（10/16〜11/28）は日曜と11/23のみ休館のため、土曜と11/3を特別開館として入れた。最寄駅は公式に記載なし。年末年始の休館日程は未確認。 2026-11-20 light: 特別展ページで会期・休館日(日曜と11/23)・無料を再確認、変更なし。",
+  "notes": "通常は土日祝・特別休館日が休館（特別休館日は展示替え等で変更あり）。最寄駅は公式に記載なし。年末年始の休館日程は公式ページに記載なし（カレンダーも日付が読めず未確認）。 2026-11-20 light: 特別展ページで会期・休館日・無料を再確認、変更なし。 2026-12-04 full: 秋季特別展（〜11/28）が「終了しました」となり、特別展ページに次の展示の掲載なし。終了した特別展と、特別展期間中の臨時開館日を削除。",
   "confidence": "medium"
 }

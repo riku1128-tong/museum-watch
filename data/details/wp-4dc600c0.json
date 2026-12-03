@@ -1,14 +1,15 @@
 {
   "id": "wp-4dc600c0",
-  "checked_at": "2026-11-27T13:14:00+09:00",
+  "checked_at": "2026-12-04T06:15:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
-  "status_note": null,
+  "status_note": "令和9年3月8日(月)からリニューアル工事のため長期休館（再開は令和11年4月予定）。今日庵文庫は通常どおり",
   "official_url": "https://www.urasenke.or.jp/textc/gallery/",
   "address": "〒602-0073 京都市上京区堀川通寺之内上る寺之内竪町682番地 裏千家センター内",
   "source_urls": [
     "https://www.urasenke.or.jp/textc/gallery/",
     "https://www.urasenke.or.jp/textc/gallery/access/",
+    "https://www.urasenke.or.jp/textc/gallery/info/%e8%8c%b6%e9%81%93%e8%b3%87%e6%96%99%e9%a4%a8-%e9%95%b7%e6%9c%9f%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
     "https://www.urasenke.or.jp/textc/gallery/exhibition_category/now/",
     "https://www.urasenke.or.jp/textc/gallery/exhibition/%e4%bb%a4%e5%92%8c8%e5%b9%b4-%e7%89%b9%e5%88%a5%e5%b1%95/"
   ],
@@ -34,7 +35,13 @@
   ],
   "closed_nth_weekdays": [],
   "holiday_rule": "open_next_weekday_closed",
-  "special_closures": [],
+  "special_closures": [
+    {
+      "from": "2027-03-08",
+      "to": "2029-03-31",
+      "reason": "リニューアル工事のため長期休館（再開は令和11年4月予定）"
+    }
+  ],
   "special_openings": [],
   "exhibitions": [
     {
@@ -70,6 +77,6 @@
   ],
   "highlights": "裏千家センター内に設けられた茶道専門の資料館（茶道総合資料館）。歴代家元ゆかりの茶道具・書跡・陶磁器などを所蔵・公開し、年数回の特別展で体系的に展示する。幕末期に近代茶道の礎を築いた十一代家元・玄々斎など、裏千家の歴史と文化を深く学べる。",
   "closed_between_exhibitions": false,
-  "notes": "祝日が月曜の場合は開館し翌火曜休館（前回特別展の公式案内による）。8月13〜16日は休館（例年）。年末年始の日付は未確認。展覧会URLを令和8年特別展の正式ページに更新（2026-10-10）。 2026-10-30 軽確認: 特別展は変わらず（前期〜11/1、後期11/3〜12/6、一般1,000円）。 2026-11-27 light: 変化なし。「令和9年 新春展」が予定に載ったが会期は未掲載のため未登録。",
+  "notes": "祝日が月曜の場合は開館し翌火曜休館（前回特別展の公式案内による）。8月13〜16日は休館（例年）。年末年始の日付は未確認。展覧会URLを令和8年特別展の正式ページに更新（2026-10-10）。 2026-10-30 軽確認: 特別展は変わらず（前期〜11/1、後期11/3〜12/6、一般1,000円）。 2026-11-27 light: 変化なし。「令和9年 新春展」が予定に載ったが会期は未掲載のため未登録。 2026-12-04 light: 12/1付「茶道資料館 長期休館のお知らせ」を確認。リニューアル工事のため令和9年3月8日〜令和11年4月（予定）休館。special_closures の終了日 2029-03-31 は「令和11年4月再開予定」からの目安。特別展（〜12/6）は変更なし。令和9年新春展は会期未掲載のため未登録。",
   "confidence": "medium"
 }

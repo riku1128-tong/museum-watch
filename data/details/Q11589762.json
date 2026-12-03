@@ -1,39 +1,28 @@
 {
   "id": "Q11589762",
-  "checked_at": "2026-11-27T13:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
-  "status_note": null,
+  "status_note": "1階の展覧会は空調機更新工事のため2026-11-30〜2027-03-05休止（3階ライブラリー等は通常利用可）",
   "official_url": "https://www.fashionmuseum.jp/",
   "address": "〒658-0032 神戸市東灘区向洋町中2-9-1",
   "source_urls": [
     "https://www.fashionmuseum.jp/",
-    "https://www.fashionmuseum.jp/about/",
-    "https://www.fashionmuseum.jp/info/info.html",
     "https://www.fashionmuseum.jp/special/",
-    "https://www.fashionmuseum.jp/collection/",
-    "https://www.fashionmuseum.jp/special/mizuki-shigeru/"
+    "https://www.fashionmuseum.jp/news/important-notice/",
+    "https://www.fashionmuseum.jp/special/so-en-sho/?page=0",
+    "https://www.fashionmuseum.jp/about/",
+    "https://www.fashionmuseum.jp/info/info.html"
   ],
   "regular_hours": [
     {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"],
       "open": "10:00",
       "close": "18:00",
       "last_entry": "17:30"
     }
   ],
-  "closed_weekdays": [
-    "mon"
-  ],
+  "closed_weekdays": ["mon"],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
@@ -45,62 +34,16 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "特別展「水木しげる 魂の漫画展」",
-      "start": "2026-09-12",
-      "end": "2026-11-29",
-      "url": "https://www.fashionmuseum.jp/special/mizuki-shigeru/",
+      "title": "特別展「第100回記念 装苑賞展」",
+      "start": "2027-03-06",
+      "end": "2027-04-18",
+      "url": "https://www.fashionmuseum.jp/special/so-en-sho/?page=0",
       "kind": "special",
-      "summary": "『ゲゲゲの鬼太郎』の水木しげるの漫画原稿・原画・愛用の道具・映像資料を紹介する大規模回顧展",
-      "recommend": "太平洋戦争で片腕を失いながらも独自の画法を確立した水木しげるの生涯を、漫画原稿・原画・愛用の道具・映像で振り返る大回顧展。少年期の原体験から晩年の作品世界まで、創作の軌跡をたどれる。",
+      "summary": "2026年に第100回を迎えた装苑賞の歴史を振り返る特別展",
+      "recommend": null,
       "admission": "一般 1,400円",
       "adult_price": 1400,
-      "hours": [
-        {
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri",
-            "sat",
-            "sun",
-            "holiday"
-          ],
-          "open": "10:00",
-          "close": "18:00",
-          "last_entry": "17:30"
-        },
-        {
-          "days": [
-            "fri",
-            "sat"
-          ],
-          "open": "10:00",
-          "close": "19:30",
-          "last_entry": "19:00"
-        },
-        {
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri",
-            "sat",
-            "sun",
-            "holiday"
-          ],
-          "open": "10:00",
-          "close": "19:30",
-          "last_entry": "19:00",
-          "from": "2026-11-22",
-          "to": "2026-11-22"
-        }
-      ],
-      "closed_dates": [
-        "2026-10-13",
-        "2026-11-24"
-      ]
+      "closed_weekdays": ["mon"]
     }
   ],
   "adult_price": null,
@@ -117,6 +60,6 @@
   ],
   "highlights": "ファッションをテーマにした公立では日本初の美術館。18世紀の宮廷衣装から現代服・各地民族衣装まで約9,000点を所蔵し、70カ国以上の民族衣装を映像で紹介する。3階のライブラリーには国内外のファッション関連書籍約45,000冊と20世紀初頭からの雑誌バックナンバーが揃い、閲覧できる。",
   "closed_between_exhibitions": false,
-  "notes": "休館日は月曜（祝日の場合は開館し翌平日休館）、年末年始（12/29〜1/3）、展示替え期間（展示室のみ）。水木しげる展開催中（9/12〜11/29）はコレクション展を休止。コレクション展の単独入館料は展示ごとに変動のため adult_price は null。特別展開催時はコレクション展も特別展の料金で両方観覧可。 2026-10-30 トップは一時メンテナンス表示だが「平常どおり開館」。休館日は月曜(11/23開館)・11/24で既存と一致。 【2026-11-07 light】トップ・特別展ページで開館10-18時、水木しげる展の休館日（11/24）が既存と一致することを確認。 2026-11-20 light: 水木しげる展の会期・休館日に変更なし。",
-  "confidence": "medium"
+  "notes": "休館日は月曜（祝日の場合は開館し翌平日休館）、年末年始（12/29〜1/3）。水木しげる展は2026-11-29に終了。2026-11-30〜2027-03-05は1階空調機更新工事のため展覧会なし（3階ライブラリー・4階セミナー室/ギャラリー・5階オルビスホールは通常利用）。装苑賞展は3/6〜4/18、月曜休館（3/22のみ開館）。コレクション展の単独入館料は展示ごとに変動のため adult_price は null。 【2026-12-04 full】公式の工事告知と装苑賞展ページで確認。",
+  "confidence": "high"
 }

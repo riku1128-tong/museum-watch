@@ -1,7 +1,7 @@
 {
   "id": "Q11648286",
-  "checked_at": "2026-11-27T13:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://k-bijutsukan.net/",
@@ -9,7 +9,7 @@
   "source_urls": [
     "https://k-bijutsukan.net/",
     "https://k-bijutsukan.net/exposition/collectionthroughthrlends2026/",
-    "https://k-bijutsukan.net/exposition/dotenkushiro70/",
+    "https://k-bijutsukan.net/exposition/collectionanimals2026/",
     "https://k-bijutsukan.net/exposition/kiji2026/",
     "https://k-bijutsukan.net/info/"
   ],
@@ -55,15 +55,15 @@
       "adult_price": 140
     },
     {
-      "title": "第100回道展 第70回釧路移動展",
-      "start": "2026-11-24",
-      "end": "2026-11-29",
-      "url": "https://k-bijutsukan.net/exposition/dotenkushiro70/",
-      "kind": "special",
-      "summary": "北海道最長の歴史を持つ公募展「道展」の釧路移動展。全道の入選作を展示",
-      "recommend": "戦後間もない頃から続く釧路移動展の第70回。日本画・油彩画から彫刻、陶芸まで、最優秀作品を含む全道選りすぐりの作品が一堂に並ぶ。",
-      "admission": "一般 500円",
-      "adult_price": 500
+      "title": "コレクション展 描かれた動物たち",
+      "start": "2026-12-19",
+      "end": "2027-01-31",
+      "url": "https://k-bijutsukan.net/exposition/collectionanimals2026/",
+      "kind": "collection",
+      "summary": "所蔵コレクションから、作家たちが表現した動物のさまざまな姿を紹介",
+      "recommend": "家畜、ペット、信仰の対象など、人と動物の多様な関わりを、所蔵作品に描かれた動物の姿からたどる。身近な生き物の見え方の違いを楽しめる。",
+      "admission": "一般 140円（大学生以下無料）",
+      "adult_price": 140
     }
   ],
   "adult_price": 140,
@@ -80,6 +80,6 @@
   ],
   "highlights": "北海道東部・釧路ゆかりの作家の作品を中心に収蔵・展示する地域密着型の美術館。生涯学習センター（まなぼっと幣舞）3階に位置し、釧路の風土が育んだ絵画や彫刻を通じて道東の美術文化を紹介する。所蔵作品のデジタルアーカイブ化にも取り組み、特殊光撮影による新視点を提示する。",
   "closed_between_exhibitions": true,
-  "notes": "月曜休館。特別展会期中の月曜日が祝日・振替休日の場合は開館（振替休館なし）。年末年始（12/29〜1/3）休館。展示替え期間も休館（日程は公式サイト参照）。入館料は展覧会ごとに異なる（コレクション展は一般140円）。コレクション展は大学生以下・65歳以上の釧路市民・障がい者手帳所持者等は無料。 2026-11-07 light: トップ・お知らせに変更なし（開館10:00-17:00、月曜休館）。展示は前回どおり。 【2026-11-13 light: トップ確認。変化なし。】 2026-11-20 light: トップ確認。開館10:00-17:00・月曜休館、変化なし。",
+  "notes": "月曜休館。特別展会期中の月曜日が祝日・振替休日の場合は開館（振替休館なし）。年末年始（12/29〜1/3）休館。展示替え期間も休館（日程は公式サイト参照）。入館料は展覧会ごとに異なる（コレクション展は一般140円）。コレクション展は大学生以下・65歳以上の釧路市民・障がい者手帳所持者等は無料。 2026-11-07 light: トップ・お知らせに変更なし（開館10:00-17:00、月曜休館）。展示は前回どおり。 【2026-11-13 light: トップ確認。変化なし。】 2026-11-20 light: トップ確認。開館10:00-17:00・月曜休館、変化なし。 2026-12-04 full: 道展移動展は終了のため削除。次回「コレクション展 描かれた動物たち」(12/19-1/31)を追加。12/7〜12/18は展示替え期間（日程は公式に明記なし）。",
   "confidence": "high"
 }

@@ -1,7 +1,7 @@
 {
   "id": "Q4677150",
-  "checked_at": "2026-11-27T13:10:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.okayama-kenbi.info/",
@@ -40,32 +40,15 @@
       "reason": "展示替え等のため"
     }
   ],
-  "special_openings": [],
+  "special_openings": [
+    {
+      "date": "2027-01-30",
+      "open": "09:00",
+      "close": "19:00",
+      "note": "第8回 みんなの参観日の会期中、19時まで開館"
+    }
+  ],
   "exhibitions": [
-    {
-      "title": "養老孟司と小檜山賢二の虫展 ～みて、かんじて、そしてかんがえよう",
-      "start": "2026-10-09",
-      "end": "2026-11-29",
-      "url": "https://www.okayama-kenbi.info/topi-mushi_ten/",
-      "kind": "special",
-      "summary": "解剖学者・養老孟司と研究者・小檜山賢二による虫の超高精細写真と言葉の展覧会",
-      "recommend": "解剖学者・養老孟司の言葉と、虫を数百倍に拡大した超高精細写真を組み合わせた異色のコラボ展。「虫を見れば世界が分かる」という視点で生命の不思議を体感できる。",
-      "admission": "一般1,500円",
-      "adult_price": 1500
-    },
-    {
-      "title": "第73回 日本伝統工芸展岡山展",
-      "start": "2026-11-12",
-      "end": "2026-11-29",
-      "url": "https://www.okayama-kenbi.info/topi-denko73/",
-      "kind": "special",
-      "summary": "人間国宝らの作品を含む工芸7部門・計284点を紹介する日本伝統工芸展の岡山巡回展",
-      "recommend": "陶芸・染織・漆芸・金工など7部門の入選入賞作と人間国宝らの作品が並ぶ国内最大規模の工芸展。同時開催の虫展に合わせ、工芸の文様に潜む昆虫の特集展示も見られる。",
-      "admission": "一般 700円（当日券。前売500円）",
-      "adult_price": 700,
-      "closed_weekdays": [],
-      "closed_dates": []
-    },
     {
       "title": "第77回 岡山県美術展覧会",
       "start": "2027-01-08",
@@ -73,6 +56,28 @@
       "url": "https://www.okayama-kenbi.info/next-exh2026/",
       "kind": "special",
       "summary": "岡山県美術展覧会（県展）。年間スケジュールに会期掲載",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "第8回 みんなの参観日",
+      "start": "2027-01-26",
+      "end": "2027-02-07",
+      "url": "https://www.okayama-kenbi.info/topi-sankanbi8/",
+      "kind": "special",
+      "summary": "教育普及展「図工の時間・美術館の時間－子どもの学び－」",
+      "recommend": null,
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "華麗なるNIPPONアンティーク陶磁 オールドノリタケとオールド大倉 日米貿易の祖—森村組創業150年",
+      "start": "2027-02-12",
+      "end": "2027-03-28",
+      "url": "https://www.okayama-kenbi.info/next-exh2026/",
+      "kind": "special",
+      "summary": "オールドノリタケとオールド大倉の陶磁器を紹介する、森村組創業150年の展覧会",
       "recommend": null,
       "admission": null,
       "adult_price": null
@@ -99,6 +104,6 @@
   ],
   "highlights": "岡山市の城下エリア・天神町に位置する県立美術館。岡山ゆかりの作家の作品を紹介する「岡山の美術展」が定評あり、I氏賞など地元新進作家の育成にも注力する。路面電車「城下」電停から徒歩3分のアクセスの良さも魅力。",
   "closed_between_exhibitions": false,
-  "notes": "提供されたofficial_url（pref.okayama.jp）は404のため https://www.okayama-kenbi.info/ を使用。年末年始の休館日程は公式サイトに日付記載なし。休館日は「月曜日（休日の場合はその翌日）・年末年始・展示替え期間」。2026-11-07 full: I氏賞展・岡山の美術展3期は11/3終了のため削除。11/8 おかやまマラソンに伴う交通規制の告知あり（休館の告知ではない）。無料観覧日は今後の予定の記載なし。 2026-11-20 light: トップの展覧会・お知らせに変更なし（虫展・日本伝統工芸展岡山展とも11/29まで）。無料観覧の新しい告知なし。 2026-11-27 light: 11/30〜2027/1/7 展示替え等のため休館の告知（再開1/8、第77回岡山県美術展覧会 1/8〜1/18）を追加。",
+  "notes": "提供されたofficial_url（pref.okayama.jp）は404のため https://www.okayama-kenbi.info/ を使用。年末年始の休館日程は公式サイトに日付記載なし。休館日は「月曜日（休日の場合はその翌日）・年末年始・展示替え期間」。2026-11-07 full: I氏賞展・岡山の美術展3期は11/3終了のため削除。11/8 おかやまマラソンに伴う交通規制の告知あり（休館の告知ではない）。無料観覧日は今後の予定の記載なし。 2026-11-20 light: トップの展覧会・お知らせに変更なし（虫展・日本伝統工芸展岡山展とも11/29まで）。無料観覧の新しい告知なし。 2026-11-27 light: 11/30〜2027/1/7 展示替え等のため休館の告知（再開1/8、第77回岡山県美術展覧会 1/8〜1/18）を追加。 2026-12-04 full: 虫展・日本伝統工芸展は11/29で終了のため削除。第8回みんなの参観日（2027/1/26〜2/7、無料、1/30は19時まで）と2027/2/12開幕のノリタケ展を追加。無料観覧日の新しい告知なし。",
   "confidence": "high"
 }

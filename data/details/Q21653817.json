@@ -1,7 +1,7 @@
 {
   "id": "Q21653817",
-  "checked_at": "2026-11-27T12:58:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": null,
@@ -11,7 +11,7 @@
     "https://toyama-glass-art-museum.jp/visitor/",
     "https://toyama-glass-art-museum.jp/outline/",
     "https://toyama-glass-art-museum.jp/exhibition/brilliant-color/",
-    "https://toyama-glass-art-museum.jp/exhibition/exhibition-7201/",
+    "https://toyama-glass-art-museum.jp/exhibition/exhibition-7608/",
     "https://toyama-glass-art-museum.jp/exhibition/exhibition-7387/"
   ],
   "regular_hours": [
@@ -52,13 +52,13 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "コレクション展 ガラスを編む、心を織る",
-      "start": "2026-06-06",
-      "end": "2026-11-29",
-      "url": "https://toyama-glass-art-museum.jp/exhibition/exhibition-7201/",
+      "title": "コレクション展 夢想の庭",
+      "start": "2026-12-05",
+      "end": "2027-06-06",
+      "url": "https://toyama-glass-art-museum.jp/exhibition/exhibition-7608/",
       "kind": "collection",
-      "summary": "富山市所蔵の現代ガラス美術作品を展示するコレクション展",
-      "recommend": null,
+      "summary": "所蔵ガラス作品20点で展示空間を「夢をさそう庭」に見立てる",
+      "recommend": "庭を理想郷や夢の小宇宙に見立て、所蔵の20点でガラスならではの不思議さを味わう展示。順路が決まっておらず、自由に歩きながら想像を広げられる。",
       "admission": "一般 200円",
       "adult_price": 200
     },
@@ -86,15 +86,7 @@
     }
   ],
   "adult_price": 200,
-  "free_days": [
-    {
-      "from": "2026-11-03",
-      "to": "2026-11-03",
-      "scope": "collection",
-      "reason": "文化の日",
-      "source_url": "https://toyama-glass-art-museum.jp/"
-    }
-  ],
+  "free_days": [],
   "free_rules": [],
   "access": [
     {
@@ -107,6 +99,6 @@
   ],
   "highlights": "隈研吾設計のTOYAMAキラリ複合施設内に位置する市立美術館。6階「グラス・アート・ガーデン」には現代ガラス美術の巨匠デイル・チフーリのインスタレーションを常設展示。御影石・ガラス・アルミを組み合わせた立山連峰を彷彿とさせる外観も印象的で、ガレやラリックなど近代ガラスの名品も所蔵する。",
   "closed_between_exhibitions": false,
-  "notes": "第1・第3水曜日休館（祝日との重なりについて記載なし）。常設展（コレクション展）大人一般200円、企画展は別料金（一般1,200円）。高校生以下・富山市在住70歳以上・障害者手帳提示者は無料。 2026-10-30: 11/3文化の日は常設展（コレクション展）無料（企画展は一般1,200円）。11/19カフェ臨時休業。周辺で路面電車軌道工事の交通規制（11/20頃まで）。 2026-10-30: 11/3文化の日は常設展（コレクション展）無料（企画展は一般1,200円）。11/19カフェ臨時休業。周辺で路面電車軌道工事の交通規制（11/20頃まで）。 2026-11-20 light: 公式トップで変更なし。",
+  "notes": "第1・第3水曜日休館（祝日との重なりについて記載なし）。常設展（コレクション展）大人一般200円、企画展は別料金（一般1,200円）。高校生以下・富山市在住70歳以上・障害者手帳提示者は無料。 2026-10-30: 11/3文化の日は常設展（コレクション展）無料（企画展は一般1,200円）。11/19カフェ臨時休業。周辺で路面電車軌道工事の交通規制（11/20頃まで）。 2026-10-30: 11/3文化の日は常設展（コレクション展）無料（企画展は一般1,200円）。11/19カフェ臨時休業。周辺で路面電車軌道工事の交通規制（11/20頃まで）。 2026-11-20 light: 公式トップで変更なし。 2026-12-04 full: 4階コレクション展は11/30〜12/4展示替えで閉場（6階・企画展は開場）。12/5から「夢想の庭」（〜2027/6/6、一般200円、休場は第1・3水曜・12/29〜1/3・5/12）。",
   "confidence": "high"
 }

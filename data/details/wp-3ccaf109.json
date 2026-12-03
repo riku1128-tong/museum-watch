@@ -1,7 +1,7 @@
 {
   "id": "wp-3ccaf109",
-  "checked_at": "2026-11-27T13:25:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/index.html",
@@ -9,58 +9,37 @@
   "source_urls": [
     "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/index.html",
     "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/19900.html",
-    "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/16921.html"
+    "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/24489.html"
   ],
   "regular_hours": [
     {
-      "days": [
-        "mon",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
+      "days": ["mon", "wed", "thu", "fri", "sat", "sun", "holiday"],
       "open": "09:00",
       "close": "17:00",
       "last_entry": "16:30"
     }
   ],
-  "closed_weekdays": [
-    "tue"
-  ],
+  "closed_weekdays": ["tue"],
   "holiday_rule": "open",
   "special_closures": [
-    {
-      "from": "2026-10-14",
-      "to": "2026-10-14",
-      "reason": "展示替え休館"
-    },
-    {
-      "from": "2026-11-04",
-      "to": "2026-11-04",
-      "reason": "休館日（公式の展覧会ページに記載）"
-    },
     {
       "from": "2026-11-30",
       "to": "2026-11-30",
       "reason": "休館日（市民ギャラリー展覧会ページに記載）"
+    },
+    {
+      "from": "2026-12-29",
+      "to": "2027-01-03",
+      "reason": "年末年始"
+    },
+    {
+      "from": "2027-01-25",
+      "to": "2027-01-25",
+      "reason": "展示替え休館（靉嘔でつながる展のページに記載）"
     }
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "線のアンソロジー　後期：驚くべき細密表現",
-      "start": "2026-10-15",
-      "end": "2026-11-29",
-      "url": "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/19900.html",
-      "kind": "special",
-      "summary": "個人所蔵の鉛筆画・銅版画・シルクスクリーンなど細密表現を紹介",
-      "recommend": "真岡市所蔵の久保コレクションに個人所蔵作品を加え、髪の毛のように細い線で描き込まれた鉛筆画や銅版画の緻密さに迫る。前期とは対照的な線の魅力を比べて楽しめる。",
-      "admission": "無料",
-      "adult_price": 0
-    },
     {
       "title": "まちかど美術館市民ギャラリー　伊里忠純展～Color Alchemy～",
       "start": "2026-11-08",
@@ -73,13 +52,13 @@
       "adult_price": 0
     },
     {
-      "title": "靉嘔でつながる展　前期",
+      "title": "靉嘔でつながる展　前期：アイオウと摺り師　世界の様相を捕らえて",
       "start": "2026-12-02",
       "end": "2027-01-24",
-      "url": "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/16921.html",
+      "url": "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/24489.html",
       "kind": "special",
-      "summary": "虹色のスペクトラムで知られる前衛芸術家・靉嘔に関連する展覧会前期",
-      "recommend": null,
+      "summary": "久保貞次郎が支援した前衛芸術家・靉嘔の版画と、制作を支えた摺り師に注目",
+      "recommend": "虹色の作品で知られる靉嘔が版画という技法を選んだ理由と、その制作を支えた摺り師の仕事に光を当てる。作家と職人の協働から作品の成り立ちが見えてくる。",
       "admission": "無料",
       "adult_price": 0
     },
@@ -101,6 +80,6 @@
   "access": [],
   "highlights": "真岡市が運営する市民向けの無料の美術館で、市所蔵の久保コレクションを中心に、線や色など切り口を変えた企画展を入れ替えながら紹介する。入館無料で気軽に立ち寄れ、街歩きの途中に現代美術や版画に触れられる。",
   "closed_between_exhibitions": false,
-  "notes": "「真岡市まちかど美術館」は田町2203-1の展示会場のほか、市が認定した市内の小規模ギャラリー（土曜のみ開館など）の総称としても使われる。本データは公式の展覧会ページに記載された会場（開館9:00-17:00、最終入館16:30、毎週火曜休館・祝日の場合は開館）に基づく。祝日の翌平日休館の記載は無いため holiday_rule は open。靉嘔でつながる展は詳細ページ未公開で観覧料を確認できていない（まちかど美術館は無料の運営）。 2026-11-07: トップに新しい展覧会「伊里忠純展」（11/8〜12/5、無料、11/30休館）を確認して追加。 2026-11-13 light: トップの掲載は前回と同じ（新しい展覧会・臨時休館なし）。 2026-11-20 light: トップの掲載は前回と同じ。靉嘔でつながる展の詳細ページ（24489）で前期の副題・観覧料無料・年末年始休館（12/29〜1/3）を確認して反映。 2026-11-20 light: トップの掲載は前回と同じ。靉嘔でつながる展の詳細ページ（24489）で前期の副題・観覧料無料・年末年始休館（12/29〜1/3）を確認して反映。 2026-11-27 light: トップの展覧会掲載は前回と同じ（新しい展覧会・臨時休館なし）。",
+  "notes": "「真岡市まちかど美術館」は田町2203-1の展示会場のほか、市が認定した市内の小規模ギャラリー（土曜のみ開館など）の総称としても使われる。本データは公式の展覧会ページに記載された会場（開館9:00-17:00、最終入館16:30、毎週火曜休館・祝日の場合は開館）に基づく。祝日の翌平日休館の記載は無いため holiday_rule は open。 2026-12-04 full: 線のアンソロジー後期は11/29で終了のため削除。靉嘔でつながる展（前期 12/2〜1/24、無料、年末年始12/29〜1/3・1/25休館。後期は1/27〜3/22）の詳細ページで前期の副題を確認して反映。伊里忠純展は12/5まで。",
   "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
   "id": "Q114905513",
-  "checked_at": "2026-11-27T12:56:06+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-04T06:15:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.mizunami.lg.jp/kankou_bunka/1004960/ichinose_museum/index.html",
@@ -42,6 +42,16 @@
       "from": "2026-12-28",
       "to": "2027-01-04",
       "reason": "年末年始"
+    },
+    {
+      "from": "2027-02-02",
+      "to": "2027-02-02",
+      "reason": "資料整理休館日"
+    },
+    {
+      "from": "2027-03-02",
+      "to": "2027-03-02",
+      "reason": "資料整理休館日"
     }
   ],
   "special_openings": [],
@@ -56,29 +66,10 @@
       "recommend": null,
       "admission": "一般 200円（高校生以下無料）",
       "adult_price": 200
-    },
-    {
-      "title": "令和8年度企画展 加納義光 回顧展",
-      "start": "2026-10-24",
-      "end": "2026-11-29",
-      "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1004960/ichinose_museum/index.html",
-      "kind": "special",
-      "summary": "加納義光の回顧展",
-      "recommend": "瑞浪在住の陶芸家・加納義光の作品をまとめて見られる回顧展。長年の制作の歩みをたどれる。",
-      "admission": null,
-      "adult_price": null
     }
   ],
   "adult_price": 200,
-  "free_days": [
-    {
-      "from": "2026-11-03",
-      "to": "2026-11-03",
-      "scope": "all",
-      "reason": "文化の日（無料開放）",
-      "source_url": "https://www.city.mizunami.lg.jp/kankou_bunka/1004960/ichinose_museum/1002221.html"
-    }
-  ],
+  "free_days": [],
   "free_rules": [],
   "access": [
     {
@@ -91,6 +82,6 @@
   ],
   "highlights": "岐阜・瑞浪市出身の彫刻家・市之瀬廣太の作品約20点を核に、同市ゆかりの彫刻家・天野裕夫の作品など石・ブロンズ・陶器・ガラスといった多彩な素材の造形作品を常設展示。丘陵の森に囲まれた落ち着いた環境で、年数回の企画展も開催する小美術館。",
   "closed_between_exhibitions": false,
-  "notes": "月曜休館（祝日の場合は翌日休館）。資料整理休館日: 12/1、2027/2/2、3/2。年末年始12/28〜1/4。高校生以下は無料。3館共通入館料（一般500円）あり。11/3は無料開放。",
+  "notes": "月曜休館（祝日の場合は翌日休館）。資料整理休館日: 12/1、2027/2/2、3/2。年末年始12/28〜1/4。高校生以下は無料。3館共通入館料（一般500円）あり。11/3は無料開放（終了）。2026-12-04 full: 加納義光回顧展は11/29終了のため削除。次の企画展は公式ページに未掲載。",
   "confidence": "high"
 }

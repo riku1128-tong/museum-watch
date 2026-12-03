@@ -1,6 +1,6 @@
 {
   "id": "Q11272278",
-  "checked_at": "2026-11-27T13:02:00+09:00",
+  "checked_at": "2026-12-04T06:15:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -36,17 +36,6 @@
   "special_closures": [],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "第23回 仏像彫刻同好会 睦展［彫刻］",
-      "start": "2026-11-25",
-      "end": "2026-11-29",
-      "url": "https://www.tsukuba.museum.ibk.ed.jp/schedule.html",
-      "kind": "special",
-      "summary": "仏像彫刻同好会による彫刻作品展（第2室）",
-      "recommend": null,
-      "admission": "無料",
-      "adult_price": 0
-    },
     {
       "title": "第79回県南高等学校連合美術展［総合］",
       "start": "2026-12-01",
@@ -134,6 +123,17 @@
       "recommend": null,
       "admission": "無料",
       "adult_price": 0
+    },
+    {
+      "title": "Cosmic art Mira　こころで、かんじて、つくる、アートの作品展［第1室］",
+      "start": "2027-03-02",
+      "end": "2027-03-07",
+      "url": "https://www.tsukuba.museum.ibk.ed.jp/schedule.html",
+      "kind": "special",
+      "summary": "こころで感じてつくるアート作品展（第1室）",
+      "recommend": null,
+      "admission": "無料",
+      "adult_price": 0
     }
   ],
   "adult_price": 0,
@@ -149,6 +149,6 @@
     }
   ],
   "highlights": "つくばエクスプレス駅直結の「つくば文化会館アルス」内に位置する公立美術館。入場無料で、茨城ゆかりの美術・歴史パネル展から現代写真・映像まで幅広い企画展を開催。筑波研究学園都市の知的な雰囲気の中、多彩なアート体験ができる。",
-  "notes": "通常入場無料。一部の展覧会は有料になる場合あり。年末年始休館（公式の利用案内に具体的な日付の記載なし）。元のURLはDNSが解決できなかったため、公式サイト（https://www.tsukuba.museum.ibk.ed.jp/）に更新。 2026-11-13 full: 公式トップと年間スケジュールで展示を更新。11/22はつくばマラソンのため公園側からの入館に規制あり。 2026-11-20 full: 公式トップと年間スケジュールを再確認。終了した展示を削除。ほかに変更なし。",
+  "notes": "通常入場無料。一部の展覧会は有料になる場合あり。年末年始休館（公式の利用案内に具体的な日付の記載なし）。元のURLはDNSが解決できなかったため、公式サイト（https://www.tsukuba.museum.ibk.ed.jp/）に更新。 2026-11-13 full: 公式トップと年間スケジュールで展示を更新。11/22はつくばマラソンのため公園側からの入館に規制あり。 2026-11-20 full: 公式トップと年間スケジュールを再確認。終了した展示を削除。ほかに変更なし。 2026-12-04 full: 年間スケジュールで確認。終了した睦展を削除し、3月上旬の展示を追加。年末年始休館の日付は引き続き公式に記載なし。",
   "confidence": "high"
 }

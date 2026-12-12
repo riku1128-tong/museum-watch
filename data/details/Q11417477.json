@@ -166,6 +166,13 @@
       "scope": "collection",
       "reason": "ふるさと誕生日（和歌山県誕生日）のため観覧無料",
       "source_url": "https://www.momaw.jp/"
+    },
+    {
+      "from": "2027-01-10",
+      "to": "2027-01-10",
+      "scope": "collection",
+      "reason": "県立近代美術館は1/10（日）入館無料（第1日曜1/3は年末年始休館のため。範囲は県の広報の記載のみで、コレクション展と推定）",
+      "source_url": "https://www.pref.wakayama.lg.jp/bcms/prefg/000200/kenmin/web/202612/facilities/"
     }
   ],
   "free_rules": [

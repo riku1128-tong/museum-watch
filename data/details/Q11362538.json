@@ -1,6 +1,6 @@
 {
   "id": "Q11362538",
-  "checked_at": "2026-11-07T17:00:00+09:00",
+  "checked_at": "2026-12-11T06:30:00+09:00",
   "check_mode": "full",
   "operating_status": "permanently_closed",
   "status_note": "2025年4月をもって閉館。建物は「みかげ芸術堂」がコンサート＆イベントスペースとして運営",
@@ -21,6 +21,6 @@
   "access": [],
   "highlights": null,
   "closed_between_exhibitions": false,
-  "notes": "公式サイトに2025年4月の閉館告知。収蔵作品は他所へ寄贈。",
+  "notes": "公式サイトに2025年4月の閉館告知。収蔵作品は他所へ寄贈。 2026-12-11: 閉館の告知（2025年4月閉館、2025.10.11更新）を再確認。",
   "confidence": "high"
 }

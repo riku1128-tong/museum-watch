@@ -1,7 +1,7 @@
 {
   "id": "Q11432755",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-11T06:30:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": "館内改修工事のため、常設展示室(コレクション展)は2026-11-16から、企画展示室は2026-12-21から休止。再開は2027年4月中の予定",
   "official_url": "https://www.city.oita.oita.jp/bunkasports/bunka/bijutsukan/",
@@ -60,17 +60,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "第65回「福田平八郎賞」第58回「朝倉文夫賞」大分市小・中、特別支援学校図画・彫塑展",
-      "start": "2026-11-26",
-      "end": "2026-12-06",
-      "url": "https://www.city.oita.oita.jp/o210/bunkasports/bunka/bijutsukan/documents/shibitenn/2026hukudaasakuraten-1.html",
-      "kind": "special",
-      "summary": "福田平八郎賞・朝倉文夫賞を冠した、大分市の小中・特別支援学校の児童生徒による図画・彫塑展",
-      "recommend": "日本画家の福田平八郎と彫刻家の朝倉文夫、大分ゆかりの二人の名を冠した賞の入賞作を中心に、市内の子どもたちの図画と彫塑の作品が企画展示室に並ぶ毎年恒例の展覧会。",
-      "admission": "無料",
-      "adult_price": 0
-    },
     {
       "title": "第75回大分県高等学校文化連盟 書道・写真 中央展",
       "start": "2026-12-10",

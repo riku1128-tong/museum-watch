@@ -1,7 +1,7 @@
 {
   "id": "Q1362638",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-11T06:30:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.nact.jp/",
@@ -17,62 +17,17 @@
     "https://www.nact.jp/exhibition_special/"
   ],
   "regular_hours": [
-    {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun"
-      ],
-      "open": "10:00",
-      "close": "20:00",
-      "last_entry": "19:30",
-      "from": "2026-12-07",
-      "to": "2026-12-10"
-    },
-    {
-      "days": [
-        "fri",
-        "sat"
-      ],
-      "open": "10:00",
-      "close": "20:00",
-      "last_entry": "19:30"
-    },
-    {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "sun"
-      ],
-      "open": "10:00",
-      "close": "18:00",
-      "last_entry": "17:30"
-    }
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "open": "10:00", "close": "20:00", "last_entry": "19:30", "from": "2026-12-07", "to": "2026-12-12"},
+    {"days": ["fri", "sat"], "open": "10:00", "close": "20:00", "last_entry": "19:30"},
+    {"days": ["mon", "tue", "wed", "thu", "sun"], "open": "10:00", "close": "18:00", "last_entry": "17:30"}
   ],
-  "closed_weekdays": [
-    "tue"
-  ],
+  "closed_weekdays": ["tue"],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
-    {
-      "from": "2026-12-28",
-      "to": "2027-01-05",
-      "reason": "年末年始"
-    }
+    {"from": "2026-12-28", "to": "2027-01-05", "reason": "年末年始"}
   ],
   "special_openings": [
-    {
-      "date": "2026-12-08",
-      "open": "10:00",
-      "close": "20:00",
-      "note": "火曜だが開館（公式カレンダー・展覧会ページの記載）"
-    }
+    {"date": "2026-12-08", "open": "10:00", "close": "20:00", "note": "火曜だが開館（公式カレンダー・展覧会ページの記載）"}
   ],
   "exhibitions": [
     {
@@ -94,76 +49,6 @@
       "summary": "萩尾望都・山岸凉子・大和和紀の約60年の創作を原画800点以上で紹介",
       "admission": "一般 2,200円",
       "adult_price": 2200
-    },
-    {
-      "title": "第51回　秋耕展",
-      "start": "2026-11-25",
-      "end": "2026-12-07",
-      "url": "http://www.syukoukai.jp",
-      "kind": "other",
-      "summary": "秋耕会による公募展",
-      "admission": "一般 700円",
-      "adult_price": 700
-    },
-    {
-      "title": "第98回　新構造展",
-      "start": "2026-11-25",
-      "end": "2026-12-07",
-      "url": "http://shinkozo.or.jp",
-      "kind": "other",
-      "summary": "新構造社による公募展",
-      "admission": "一般 800円",
-      "adult_price": 800
-    },
-    {
-      "title": "2026年度 伝統的工芸品公募作品展",
-      "start": "2026-11-25",
-      "end": "2026-12-07",
-      "url": "https://kyokai.kougeihin.jp/kouboten/",
-      "kind": "other",
-      "summary": "伝統的工芸品産業振興協会による公募展",
-      "admission": "無料",
-      "adult_price": 0
-    },
-    {
-      "title": "JAGDA国際学生ポスターアワード 2026",
-      "start": "2026-11-25",
-      "end": "2026-12-07",
-      "url": "https://jagda-gakusei.jp/",
-      "kind": "other",
-      "summary": "日本グラフィックデザイン協会による国際学生ポスター展",
-      "admission": "無料",
-      "adult_price": 0
-    },
-    {
-      "title": "第18回　躍動する現代作家展",
-      "start": "2026-11-26",
-      "end": "2026-12-06",
-      "url": "https://www.toram.info/",
-      "kind": "other",
-      "summary": "現代作家による公募展",
-      "admission": "一般 1,000円",
-      "adult_price": 1000
-    },
-    {
-      "title": "21世紀アートボーダレス展　Japan Renaissance",
-      "start": "2026-11-26",
-      "end": "2026-12-05",
-      "url": "https://21art.jp",
-      "kind": "other",
-      "summary": "21世紀アートボーダレス展による公募展",
-      "admission": "無料",
-      "adult_price": 0
-    },
-    {
-      "title": "ナナ展",
-      "start": "2026-11-27",
-      "end": "2026-12-07",
-      "url": "https://nanakusakai.com/",
-      "kind": "other",
-      "summary": "ナナ草花会による展覧会",
-      "admission": "無料",
-      "adult_price": 0
     },
     {
       "title": "第51回　土日会展",
@@ -229,9 +114,9 @@
       "title": "第43回　産経国際書展　新春展",
       "start": "2027-01-20",
       "end": "2027-02-01",
-      "url": "https://www.nact.jp/exhibition_public/",
+      "url": "https://sankei-shokai.jp/",
       "kind": "other",
-      "summary": "公募展（主催団体による）",
+      "summary": "産経国際書会による書の公募展",
       "admission": "一般 500円",
       "adult_price": 500
     },
@@ -239,9 +124,9 @@
       "title": "第4回　FPA PROFESSIONAL FOOD PHOTOGRAPHY AWARDS 受賞作品　展覧会",
       "start": "2027-01-20",
       "end": "2027-02-01",
-      "url": "https://www.nact.jp/exhibition_public/",
+      "url": "https://www.fpa-japan.com/",
       "kind": "other",
-      "summary": "公募展（主催団体による）",
+      "summary": "フード写真アワードの受賞作品展",
       "admission": "無料",
       "adult_price": 0
     },
@@ -249,9 +134,9 @@
       "title": "第39回　平泉展",
       "start": "2027-01-20",
       "end": "2027-02-01",
-      "url": "https://www.nact.jp/exhibition_public/",
+      "url": "https://www.heisenkai.org/",
       "kind": "other",
-      "summary": "公募展（主催団体による）",
+      "summary": "平泉会による公募展",
       "admission": "無料",
       "adult_price": 0
     },
@@ -259,9 +144,9 @@
       "title": "第8回　和紙ちぎり絵創作展",
       "start": "2027-01-21",
       "end": "2027-02-01",
-      "url": "https://www.nact.jp/exhibition_public/",
+      "url": "https://www.hakubi.net/chigirie/",
       "kind": "other",
-      "summary": "公募展（主催団体による）",
+      "summary": "和紙ちぎり絵の創作展",
       "admission": "無料",
       "adult_price": 0
     },
@@ -269,9 +154,9 @@
       "title": "国際公募展　美は国境を越えて2027",
       "start": "2027-01-21",
       "end": "2027-01-31",
-      "url": "https://www.nact.jp/exhibition_public/",
+      "url": "https://sumi-e.net/",
       "kind": "other",
-      "summary": "公募展（主催団体による）",
+      "summary": "水墨画などの国際公募展",
       "admission": "一般 500円",
       "adult_price": 500
     },
@@ -279,9 +164,129 @@
       "title": "第49回　國際書画展",
       "start": "2027-01-21",
       "end": "2027-02-01",
+      "url": "http://www.shubi.jp/kokusai/",
+      "kind": "other",
+      "summary": "書画の国際公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "東京書作展 選抜作家展 2027",
+      "start": "2027-02-03",
+      "end": "2027-02-14",
+      "url": "https://www.tokyo-np.co.jp/ky/sho",
+      "kind": "other",
+      "summary": "東京書作展の選抜作家による書展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "第59回　等迦展",
+      "start": "2027-02-03",
+      "end": "2027-02-15",
+      "url": "https://www.toka-kai.com",
+      "kind": "other",
+      "summary": "等迦会による公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "第71回　新槐樹社展",
+      "start": "2027-02-03",
+      "end": "2027-02-15",
+      "url": "https://www.shinkaijusha.jp",
+      "kind": "other",
+      "summary": "新槐樹社による公募展",
+      "admission": "一般 700円",
+      "adult_price": 700
+    },
+    {
+      "title": "第25回　NAU21世紀美術連立展",
+      "start": "2027-02-03",
+      "end": "2027-02-14",
+      "url": "https://nau21.jp/",
+      "kind": "other",
+      "summary": "NAU21世紀美術連立展の公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "第36回　全日本アートサロン絵画大賞展",
+      "start": "2027-02-04",
+      "end": "2027-02-15",
+      "url": "https://art-salon.jp",
+      "kind": "other",
+      "summary": "全日本アートサロンによる絵画の公募展",
+      "admission": "一般 500円",
+      "adult_price": 500
+    },
+    {
+      "title": "第67回　日本書作院展",
+      "start": "2027-02-05",
+      "end": "2027-02-14",
+      "url": "https://shosakuin.net",
+      "kind": "other",
+      "summary": "日本書作院による書の公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "第52回　あきつ会書道展",
+      "start": "2027-02-05",
+      "end": "2027-02-14",
       "url": "https://www.nact.jp/exhibition_public/",
       "kind": "other",
-      "summary": "公募展（主催団体による）",
+      "summary": "あきつ会による書道展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "第67回　現日春季書展",
+      "start": "2027-02-17",
+      "end": "2027-03-01",
+      "url": "https://gennichikai.com",
+      "kind": "other",
+      "summary": "現日会による書の公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "2026年度第50回　東京五美術大学　連合卒業・修了制作展",
+      "start": "2027-02-19",
+      "end": "2027-02-28",
+      "url": "https://www.nact.jp/exhibition_public/",
+      "kind": "other",
+      "summary": "東京の五美術大学による卒業・修了制作展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "DOUBLE ANNUAL 2027",
+      "start": "2027-02-20",
+      "end": "2027-02-28",
+      "url": "https://www.kyoto-art.ac.jp",
+      "kind": "other",
+      "summary": "京都芸術大学の学生作品展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "2027　汎美展",
+      "start": "2027-03-03",
+      "end": "2027-03-15",
+      "url": "http://www.hanbi.jp/",
+      "kind": "other",
+      "summary": "汎美会による公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
+      "title": "第63回　創玄展",
+      "start": "2027-03-04",
+      "end": "2027-03-14",
+      "url": "https://www.sogen.or.jp",
+      "kind": "other",
+      "summary": "創玄書道会による書の公募展",
       "admission": "無料",
       "adult_price": 0
     }
@@ -289,22 +294,10 @@
   "adult_price": null,
   "closed_between_exhibitions": false,
   "access": [
-    {
-      "station": "乃木坂",
-      "lines": "東京メトロ千代田線",
-      "exit": "6番出口",
-      "walk_min": 1,
-      "note": "6番出口から美術館に直結"
-    },
-    {
-      "station": "六本木",
-      "lines": "東京メトロ日比谷線・都営大江戸線",
-      "exit": "日比谷線4a出口・大江戸線7出口",
-      "walk_min": 5,
-      "note": null
-    }
+    {"station": "乃木坂", "lines": "東京メトロ千代田線", "exit": "6番出口", "walk_min": 1, "note": "6番出口から美術館に直結"},
+    {"station": "六本木", "lines": "東京メトロ日比谷線・都営大江戸線", "exit": "日比谷線4a出口・大江戸線7出口", "walk_min": 5, "note": null}
   ],
   "highlights": "建築家・黒川紀章が手がけた最後の美術館で、大波のようにうねるガラスカーテンウォールが特徴。常設コレクションを持たず、国内最大級の展示スペースで多彩な企画展・公募展を開催するアートセンター",
-  "notes": "企画展会期中は毎週金・土曜20:00まで（通常18:00）、12/7〜12/10は全曜日20:00まで。11/4（水）は11/3祝日開館の振替休館。公募展の観覧料・時間は団体ごとに異なる。常設コレクションが無いため館共通の adult_price は null（各展覧会の料金を参照）。 【2026-11-27 full】トップ確認。日展（11/22終了）を削除。ニュース一覧ページは404。 【2026-12-04 light】トップ確認。12/8（火）臨時開館とルーヴル展の夜間開館（12/7〜12/12）の告知は登録済みの内容と一致、変更なし。次回企画展「ディーヴァ展」(2027-03-24〜07-19) は3か月先より後のため未登録。",
+  "notes": "企画展会期中は毎週金・土曜20:00まで（通常18:00）、ルーヴル展の夜間開館で12/7〜12/12は全曜日20:00まで（2026-11-27 のお知らせ）。11/4（水）は11/3祝日開館の振替休館。公募展の観覧料・時間は団体ごとに異なる。常設コレクションが無いため館共通の adult_price は null（各展覧会の料金を参照）。 【2026-12-11 full】トップ・公募展一覧確認。会期終了の公募展を削除し、2027年3月上旬までに始まる公募展を追加。夜間開館の期間を公式お知らせの見出しに合わせて12/7〜12/12に修正。次回企画展「ディーヴァ展」(2027-03-24〜07-19) は3か月先より後のため未登録。",
   "confidence": "high"
 }

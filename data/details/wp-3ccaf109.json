@@ -1,6 +1,6 @@
 {
   "id": "wp-3ccaf109",
-  "checked_at": "2026-12-04T06:15:00+09:00",
+  "checked_at": "2026-12-11T06:30:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -40,17 +40,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "まちかど美術館市民ギャラリー　伊里忠純展～Color Alchemy～",
-      "start": "2026-11-08",
-      "end": "2026-12-05",
-      "url": "https://www.city.moka.lg.jp/event_bunka_sports/rekishi_bunka/bunka_geijutsu/1/24246.html",
-      "kind": "special",
-      "summary": "市民ギャラリーでの伊里忠純の個展",
-      "recommend": null,
-      "admission": "無料",
-      "adult_price": 0
-    },
     {
       "title": "靉嘔でつながる展　前期：アイオウと摺り師　世界の様相を捕らえて",
       "start": "2026-12-02",

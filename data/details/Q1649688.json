@@ -1,7 +1,7 @@
 {
   "id": "Q1649688",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-11T06:30:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.mot-art-museum.jp/",
@@ -48,16 +48,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "多田美波―光、凛と ゆれる",
-      "start": "2026-08-29",
-      "end": "2026-12-06",
-      "url": "https://www.mot-art-museum.jp/exhibitions/Tada-Minami/",
-      "kind": "special",
-      "summary": "戦後の抽象彫刻家・多田美波の没後初の大規模回顧展。彫刻・照明・建築関連作品など約70点",
-      "admission": "一般 1,600円",
-      "adult_price": 1600
-    },
     {
       "title": "共時的星叢──時を共にした星たち　越境する芸術のまなざし",
       "start": "2026-09-05",

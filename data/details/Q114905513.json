@@ -1,7 +1,7 @@
 {
   "id": "Q114905513",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.mizunami.lg.jp/kankou_bunka/1004960/ichinose_museum/index.html",
@@ -33,11 +33,6 @@
   ],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
-    {
-      "from": "2026-12-01",
-      "to": "2026-12-01",
-      "reason": "資料整理休館日"
-    },
     {
       "from": "2026-12-28",
       "to": "2027-01-04",

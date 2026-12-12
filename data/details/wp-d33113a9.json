@@ -1,6 +1,6 @@
 {
   "id": "wp-d33113a9",
-  "checked_at": "2026-12-04T06:15:00+09:00",
+  "checked_at": "2026-12-12T11:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -52,21 +52,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "第21回 MOA美術館品川区児童作品展",
-      "start": "2026-12-05",
-      "end": "2026-12-07",
-      "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2026.12.html",
-      "kind": "other",
-      "summary": "品川区の児童による絵画作品展",
-      "recommend": null,
-      "admission": "無料",
-      "adult_price": 0,
-      "hours": [
-        {"days": ["sat", "sun"], "open": "10:00", "close": "17:00", "from": "2026-12-05", "to": "2026-12-06"},
-        {"days": ["mon"], "open": "10:00", "close": "13:00", "from": "2026-12-07", "to": "2026-12-07"}
-      ]
-    },
     {
       "title": "第18回 図工ランド展",
       "start": "2026-12-11",

@@ -1,7 +1,7 @@
 {
   "id": "wp-e2e58fdb",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.niigata.lg.jp/nam/",
@@ -61,17 +61,6 @@
     }
   ],
   "exhibitions": [
-    {
-      "title": "第20回秋葉区美術展覧会",
-      "start": "2026-11-28",
-      "end": "2026-12-06",
-      "url": "https://www.city.niigata.lg.jp/nam/exhibitions/fy2026exh/index.html",
-      "kind": "other",
-      "summary": "秋葉区の美術愛好家による公募展",
-      "recommend": null,
-      "admission": "無料",
-      "adult_price": 0
-    },
     {
       "title": "第22回新潟教育アート展",
       "start": "2027-01-04",

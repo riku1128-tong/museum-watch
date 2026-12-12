@@ -1,6 +1,6 @@
 {
   "id": "wp-35bc875e",
-  "checked_at": "2026-12-04T06:15:00+09:00",
+  "checked_at": "2026-12-12T11:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -32,51 +32,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "第25回 国画会大阪作家展",
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "url": "https://www.enokojima-art.jp/event/17088/",
-      "kind": "other",
-      "summary": "国画会大阪支部の作家展",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "11:00", "close": "18:00"},
-        {"days": ["sun"], "open": "11:00", "close": "16:00", "from": "2026-12-06", "to": "2026-12-06"}
-      ]
-    },
-    {
-      "title": "前田薫子 個展 「世界という名のブランケット」",
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
-      "kind": "other",
-      "summary": "前田薫子の個展（Room 3）",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "11:00", "close": "19:00"},
-        {"days": ["sun"], "open": "10:00", "close": "16:00", "from": "2026-12-06", "to": "2026-12-06"}
-      ]
-    },
-    {
-      "title": "OM SYSTEMズイコークラブ 第42回 大阪支部写真展",
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
-      "kind": "other",
-      "summary": "OM SYSTEMズイコークラブ大阪支部の写真展（Room 4B）",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null,
-      "hours": [
-        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "10:15", "close": "18:00"},
-        {"days": ["sun"], "open": "10:15", "close": "16:00", "from": "2026-12-06", "to": "2026-12-06"}
-      ]
-    },
     {
       "title": "第13回 松の木会写真展",
       "start": "2026-12-08",
@@ -179,7 +134,36 @@
       "adult_price": null,
       "hours": [
         {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "10:00", "close": "20:00"},
-        {"days": ["sun"], "open": "10:00", "close": "16:00", "from": "2026-12-27", "to": "2026-12-27"}
+        {"days": ["sun"], "open": "10:00", "close": "14:00", "from": "2026-12-27", "to": "2026-12-27"}
+      ]
+    },
+    {
+      "title": "くっきー!「乙女展」 in 大阪",
+      "start": "2027-01-08",
+      "end": "2027-01-23",
+      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
+      "kind": "other",
+      "summary": "くっきー!の展覧会（Room 1・2）",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null,
+      "hours": [
+        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "10:00", "close": "20:00"}
+      ]
+    },
+    {
+      "title": "大阪教育大学 教育協働学科 芸術表現専攻 美術表現コース 卒業制作展 2027",
+      "start": "2027-02-02",
+      "end": "2027-02-07",
+      "url": "https://www.enokojima-art.jp/event/rental-enoco/schedule",
+      "kind": "other",
+      "summary": "大阪教育大学 美術表現コースの卒業制作展（Room 1・2・3）",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null,
+      "hours": [
+        {"days": ["tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "10:00", "close": "20:00"},
+        {"days": ["sun"], "open": "10:00", "close": "16:00", "from": "2027-02-07", "to": "2027-02-07"}
       ]
     },
     {
@@ -212,6 +196,6 @@
   ],
   "highlights": "展覧会やイベント、ワークショップを通じてアートやデザインの力で社会の課題に向き合う大阪府の文化施設。展示室のほか音響ルームやライブラリーを備え、親子向けの講座なども開かれる。入館は無料。",
   "closed_between_exhibitions": false,
-  "notes": "開館時間 10:00-21:00 は施設全体。ギャラリー（Room1〜4）は催しごとに時間が異なる。祝日の扱いは公式に明記なし。2027年7月〜2028年2月に大規模修繕工事の予定（長期休館の予定なし）。貸ギャラリーの展示は開催予定表（rental-enoco/schedule）から 2027-02 までを登録。観覧料は各ページに記載なし（未確認）。4階ライブラリー閉鎖期間のお知らせ（11/15付）あり、館自体の休館ではない。2026-11-27 full: 年末年始休館12/29-1/3をトップで再確認。2026-12-04 full: 終了した11/24-29の展示を削除、SEKAI+1（12/22-27）を追加。開催予定表で12/27は最終日16:00まで。",
+  "notes": "開館時間 10:00-21:00 は施設全体。ギャラリー（Room1〜4）は催しごとに時間が異なる。祝日の扱いは公式に明記なし。2027年7月〜2028年2月に大規模修繕工事の予定（長期休館の予定なし）。貸ギャラリーの展示は開催予定表（rental-enoco/schedule）から 2027-02 までを登録。観覧料は各ページに記載なし（未確認）。4階ライブラリー閉鎖期間のお知らせ（11/15付）あり、館自体の休館ではない。2026-11-27 full: 年末年始休館12/29-1/3をトップで再確認。2026-12-04 full: 終了した11/24-29の展示を削除、SEKAI+1（12/22-27）を追加。開催予定表で12/27は最終日16:00まで。2026-12-12 full: 終了した12/1-6の展示3件を削除。開催予定表の更新を反映し、SEKAI+1の最終日を14:00までに修正、くっきー!「乙女展」(1/8-1/23)と大阪教育大学 美術表現コース卒業制作展(2/2-2/7)を追加。休館日は月曜・12/29-1/3を再確認。",
   "confidence": "medium"
 }

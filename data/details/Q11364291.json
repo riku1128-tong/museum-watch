@@ -1,7 +1,7 @@
 {
   "id": "Q11364291",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://hiroshige-ena.jp/",
@@ -44,23 +44,23 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "生誕200年記念　二代広重―広重イズムの在処（ありか）―",
-      "start": "2026-10-01",
-      "end": "2026-12-06",
-      "url": "https://hiroshige-ena.jp/hiroshige2-where-hiroshige-ism-lives2026/",
-      "kind": "special",
-      "summary": "初代広重の名跡を継いだ二代広重（歌川重宣）の生誕200年記念展。「諸国名所百景」65点と初代広重作品42点を比較展示",
-      "recommend": "師・初代広重の画風を踏まえながら独自表現に挑んだ二代広重にスポットを当てる回顧展。小林清親・川瀬巴水ら「広重イズム」の系譜も追い、近世から近代へ受け継がれた浮世絵の流れを体感できる。",
-      "admission": "一般820円",
-      "adult_price": 820
-    },
-    {
       "title": "超定番！浮世絵東海道おすすめスポット",
       "start": "2026-12-10",
       "end": "2027-02-23",
       "url": "https://hiroshige-ena.jp/must-see-ukiyo-e-views-of-the-tokaido/",
       "kind": "special",
       "summary": "東海道の定番名所を描いた浮世絵を集めた企画展。広重・英泉ほか江戸浮世絵の名品を紹介",
+      "recommend": null,
+      "admission": "一般520円",
+      "adult_price": 520
+    },
+    {
+      "title": "浮世絵花らんまん",
+      "start": "2027-02-27",
+      "end": "2027-03-28",
+      "url": "https://hiroshige-ena.jp/annual-schedule2026/",
+      "kind": "special",
+      "summary": "企画展。春の花を題材にした浮世絵を紹介",
       "recommend": null,
       "admission": "一般520円",
       "adult_price": 520

@@ -1,7 +1,7 @@
 {
   "id": "Q3329572",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.yamatane-museum.jp/",
@@ -49,17 +49,6 @@
   "special_closures": [],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "ザ・ベスト・オブ・山種コレクションⅠ―横山大観、竹内栖鳳から上村松園、速水御舟へ―",
-      "start": "2026-10-10",
-      "end": "2026-12-06",
-      "url": "https://www.yamatane-museum.jp/exhibitions/2026/yamatane-collection1.html",
-      "kind": "special",
-      "summary": "重要文化財・竹内栖鳳《班猫》など近代日本画の名品約40点",
-      "recommend": "開館60周年記念特別シリーズ第3弾。重要文化財の竹内栖鳳《班猫》をはじめ、横山大観・上村松園・速水御舟ら日本近代日本画を代表する名品約40点が一堂に。山種コレクションの精華を一気に体感できる充実の展覧会。",
-      "admission": "一般 1,500円",
-      "adult_price": 1500
-    },
     {
       "title": "ザ・ベスト・オブ・山種コレクションⅡ―東山魁夷、平山郁夫から千住博、山口晃へ―",
       "start": "2026-12-12",

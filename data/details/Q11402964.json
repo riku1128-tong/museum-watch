@@ -1,7 +1,7 @@
 {
   "id": "Q11402964",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://artmuseum.pref.hokkaido.lg.jp/obj",
@@ -45,7 +45,7 @@
     },
     {
       "from": "2026-12-29",
-      "to": "2027-01-03",
+      "to": "2027-01-04",
       "reason": "年末年始"
     }
   ],

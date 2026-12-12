@@ -1,7 +1,7 @@
 {
   "id": "Q11603353",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.lalique-museum.com/",
@@ -39,19 +39,7 @@
     }
   ],
   "special_openings": [],
-  "exhibitions": [
-    {
-      "title": "ルネ・ラリックにみる日本とフランスの\"かわいい\"文化交流",
-      "start": "2026-03-20",
-      "end": "2026-12-06",
-      "url": "https://www.lalique-museum.com/",
-      "kind": "special",
-      "summary": "ラリックの作品を\"かわいい\"の視点で紹介し、竹久夢二ら同時代の日本の芸術家の作品も展示",
-      "recommend": "アール・ヌーヴォーとアール・デコの巨匠ラリックの眼を通して、日本とフランスの美意識の共鳴を読み解く企画展。香水瓶やガラス装飾品など珠玉の作品群から「かわいい」の原点をたどれる。",
-      "admission": "大人 1,500円",
-      "adult_price": 1500
-    }
-  ],
+  "exhibitions": [],
   "adult_price": 1500,
   "closed_between_exhibitions": false,
   "access": [

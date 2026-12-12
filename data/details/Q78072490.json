@@ -1,7 +1,7 @@
 {
   "id": "Q78072490",
-  "checked_at": "2026-12-04T06:15:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-12T11:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://navam.jp/",
@@ -41,53 +41,12 @@
     },
     {
       "from": "2026-12-11",
-      "to": "2027-03-31",
+      "to": "2027-04-02",
       "reason": "冬季休館"
     }
   ],
   "special_openings": [],
-  "exhibitions": [
-    {
-      "title": "常設展示室でARアートを展示",
-      "start": "2026-10-31",
-      "end": "2026-12-10",
-      "kind": "other",
-      "summary": "牧利保「北安曇池田町風景」にアプリをかざすとARで絵が動く",
-      "admission": null,
-      "adult_price": null,
-      "url": "https://navam.jp/exhibition-details/augmentedrealityart/"
-    },
-    {
-      "title": "silent letter eri展 2026 ～重ねる～",
-      "start": "2026-10-31",
-      "end": "2026-12-10",
-      "kind": "other",
-      "summary": "貸館による個展",
-      "admission": "一般 700円",
-      "adult_price": 700,
-      "url": "https://navam.jp/exhibition-details/silent-letter-eri%e5%b1%95-2026/"
-    },
-    {
-      "title": "信州池田クラフト展 2026",
-      "start": "2026-10-31",
-      "end": "2026-12-10",
-      "url": "https://navam.jp/exhibition-details/%e4%bf%a1%e5%b7%9e%e6%b1%a0%e7%94%b0%e3%82%af%e3%83%a9%e3%83%95%e3%83%88%e5%b1%95-2026/",
-      "kind": "other",
-      "summary": "貸館によるクラフト作家グループ展",
-      "admission": "無料（館内ロビー）",
-      "adult_price": 0
-    },
-    {
-      "title": "そして、めぐる。― 安曇野のこだま ―",
-      "start": "2026-11-21",
-      "end": "2026-12-10",
-      "url": "https://navam.jp/exhibition-details/azuminonokodama/",
-      "kind": "other",
-      "summary": "貸館による個展",
-      "admission": "入場無料（常設展・企画展は別料金）",
-      "adult_price": 0
-    }
-  ],
+  "exhibitions": [],
   "adult_price": 400,
   "free_days": [
     {
@@ -116,6 +75,6 @@
     }
   ],
   "highlights": "北アルプス連峰と安曇野の田園風景を一望できる高台に立つ美術館。眺望そのものが見どころで、地域ゆかりの作家によるキルトや陶芸などの企画展・公募展を年間を通じて開催している",
-  "notes": "冬季休館は12/11〜3月末日。10/19〜10/30は展示替え休館。展覧会は貸館による個展・団体展が多く、公式サイトの告知に基づいて記載。2026-10-23 トップと展覧会一覧を確認。 2026-11-07: トップを確認。展示・休館に変更なし。信州池田クラフト展は観覧料無料と記載。 2026-11-13 light: 変更なし。 2026-11-20 full: 茶陶展は終了のため削除。ARアート展の会期が12/10までに更新。 2026-11-27 full: eri展の観覧料（一般700円）とグループ展の入場無料を追記。他は変更なし。 2026-12-04 light: 12/6(日)は入館無料デー（全館無料）の告知を free_days に追加。冬季休館12/11〜は変更なし。",
+  "notes": "冬季休館は12/11〜3月末日。10/19〜10/30は展示替え休館。展覧会は貸館による個展・団体展が多く、公式サイトの告知に基づいて記載。2026-10-23 トップと展覧会一覧を確認。 2026-11-07: トップを確認。展示・休館に変更なし。信州池田クラフト展は観覧料無料と記載。 2026-11-13 light: 変更なし。 2026-11-20 full: 茶陶展は終了のため削除。ARアート展の会期が12/10までに更新。 2026-11-27 full: eri展の観覧料（一般700円）とグループ展の入場無料を追記。他は変更なし。 2026-12-04 light: 12/6(日)は入館無料デー（全館無料）の告知を free_days に追加。冬季休館12/11〜は変更なし。 2026-12-12 full: トップ確認。冬季休館中（2026-12-11〜2027-04-02）。12/10 までの展示はすべて終了のため exhibitions を空にした。再開後の展覧会は未掲載。",
   "confidence": "high"
 }

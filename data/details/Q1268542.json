@@ -1,6 +1,6 @@
 {
   "id": "Q1268542",
-  "checked_at": "2026-12-11T06:30:00+09:00",
+  "checked_at": "2026-12-18T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": "季節開館の館。展示替えのため休館中、次回開館は2027年3月13日（土）〜6月13日（日）",
@@ -43,7 +43,19 @@
     }
   ],
   "special_openings": [],
-  "exhibitions": [],
+  "exhibitions": [
+    {
+      "title": "永遠の北朝　ひびきあう東西の理想郷へのあゆみ",
+      "start": "2027-03-13",
+      "end": "2027-06-13",
+      "url": "http://www.miho.jp/exhibition/spring2027/",
+      "kind": "special",
+      "summary": "開館30周年記念 春季特別展（北館）",
+      "recommend": null,
+      "admission": "一般 1,300円",
+      "adult_price": 1300
+    }
+  ],
   "adult_price": 1300,
   "free_days": [],
   "free_rules": [],

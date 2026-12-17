@@ -1,7 +1,7 @@
 {
   "id": "Q85876422",
-  "checked_at": "2026-12-11T06:30:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-18T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.saku.nagano.jp/bunka/sakubun/tenraikinenkan/index.html",
@@ -51,23 +51,6 @@
       "recommend": "近代書道の父・比田井天来の生涯を代表作で辿る50周年記念展。普段は見られない絹大判色紙などの貴重作品に加え、全国書家と地元の子どもたちとの共同制作大作も見どころ。",
       "admission": "一般 310円",
       "adult_price": 310
-    },
-    {
-      "title": "第十五回 比田井天来・小琴顕彰 佐久全国臨書展",
-      "start": "2026-11-21",
-      "end": "2026-12-13",
-      "url": "https://www.city.saku.nagano.jp/bunka/sakubun/tenraikinenkan/15rinnsyoten.html",
-      "kind": "special",
-      "summary": "比田井天来・小琴の書を手本に全国の書家が臨書した公募展。第15回。会場は佐久市立近代美術館（天来記念館主催）。",
-      "recommend": "書道の近代化を牽引した比田井天来・小琴の故郷・佐久で毎年開かれる全国公募の臨書展。天来の臨書精神を受け継ぐ全国の書家の作品が一堂に会する。",
-      "admission": "無料（会場：佐久市立近代美術館）",
-      "adult_price": 0,
-      "closed_dates": [
-        "2026-11-24",
-        "2026-11-30",
-        "2026-12-03",
-        "2026-12-07"
-      ]
     }
   ],
   "adult_price": 310,

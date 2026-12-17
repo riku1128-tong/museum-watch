@@ -1,7 +1,7 @@
 {
   "id": "Q78120016",
-  "checked_at": "2026-12-11T06:30:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-18T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.seribi.jp/",
@@ -42,6 +42,11 @@
       "from": "2026-12-14",
       "to": "2027-01-04",
       "reason": "展示替え・年末年始休館"
+    },
+    {
+      "from": "2027-02-12",
+      "to": "2027-02-12",
+      "reason": "臨時休館日（展覧会ページの休館日表記）"
     }
   ],
   "special_openings": [],

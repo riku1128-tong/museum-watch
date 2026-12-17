@@ -1,7 +1,7 @@
 {
   "id": "Q5157831",
-  "checked_at": "2026-12-12T11:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-18T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "http://okawamuseum.jp/",
@@ -33,32 +33,15 @@
     "mon"
   ],
   "holiday_rule": "open_next_weekday_closed",
-  "special_closures": [],
-  "special_openings": [],
-  "exhibitions": [
+  "special_closures": [
     {
-      "title": "ベン・シャーン ―つたえる手",
-      "start": "2026-10-10",
-      "end": "2026-12-13",
-      "url": "https://okawamuseum.jp/information-detail.php?f=990782cb1ecb87d36dc973d8d30f22e8",
-      "kind": "special",
-      "summary": "大川美術館・高崎市美術館の2館コレクション約100点が初めて一堂に会するベン・シャーン展",
-      "recommend": "社会的テーマに向き合い「伝える」ことを信念とした画家ベン・シャーンの版画・絵画約100点を一挙公開。高崎市美術館との2館コレクションが初めて一堂に並ぶ希少な機会で、つたえる手の力強さを体感できる。",
-      "admission": null,
-      "adult_price": null
-    },
-    {
-      "title": "アメリカのモダン・アート ―ジョン・スローンからポップ・アートまで―",
-      "start": "2026-10-10",
-      "end": "2026-12-13",
-      "url": null,
-      "kind": "special",
-      "summary": "ジョン・スローンの銅版画を中心に、アンディ・ウォーホルやトム・ウェッセルマンらの作品で20世紀アメリカ美術を紹介",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null
+      "from": "2026-12-14",
+      "to": "2027-01-22",
+      "reason": "展示作品入れ替えのため休館"
     }
   ],
+  "special_openings": [],
+  "exhibitions": [],
   "adult_price": 1200,
   "free_days": [],
   "free_rules": [],

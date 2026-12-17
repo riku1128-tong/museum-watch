@@ -1,6 +1,6 @@
 {
   "id": "Q11561694",
-  "checked_at": "2026-12-12T11:00:00+09:00",
+  "checked_at": "2026-12-18T09:00:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
@@ -85,6 +85,28 @@
       "recommend": "彫刻家・舟越桂の父、舟越直木の没後10年回顧展。平面・抽象彫刻・ドローイングを通じて「見えないもの」に形を与え続けた独創的な世界を体感できる。父と息子の二人の異才を持つ舟越家の芸術的背景にも触れられる。",
       "admission": "一般 1,000円",
       "adult_price": 1000
+    },
+    {
+      "title": "2027 松濤美術館公募展",
+      "start": "2027-02-28",
+      "end": "2027-03-14",
+      "url": "https://shoto-museum.jp/exhibitions/2027koubo/",
+      "kind": "special",
+      "summary": "公募展。公式トップに会期のみ掲載",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "サロン展",
+      "start": "2027-02-28",
+      "end": "2027-03-14",
+      "url": "https://shoto-museum.jp/exhibitions/2027salon/",
+      "kind": "special",
+      "summary": "サロン展。公式トップに会期のみ掲載",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
     }
   ],
   "closed_between_exhibitions": true,

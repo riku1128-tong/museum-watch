@@ -1,6 +1,6 @@
 {
   "id": "Q11606115",
-  "checked_at": "2026-12-12T11:00:00+09:00",
+  "checked_at": "2026-12-18T09:00:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
@@ -54,6 +54,17 @@
       "recommend": "17世紀以降ヨーロッパで憧れの的となった東洋磁器から、マイセン窯の誕生、そして巨匠ヴェルナーの絵付けの世界へ。現代マイセンの物語性ある磁器を間近で味わえる。",
       "admission": "一般 2,000円",
       "adult_price": 2000
+    },
+    {
+      "title": "絹の美、織の技 ―山口伊太郎と源氏物語錦織絵巻",
+      "start": "2027-03-06",
+      "end": "2027-05-09",
+      "url": "https://www.emuseum.or.jp/exhibition/next_exhi.html",
+      "kind": "special",
+      "summary": "山口伊太郎と源氏物語錦織絵巻を紹介する特別展",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
     }
   ],
   "closed_between_exhibitions": true,

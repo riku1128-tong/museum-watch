@@ -1,7 +1,7 @@
 {
   "id": "wp-b7d54a4b",
-  "checked_at": "2026-12-12T11:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-18T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://ishigami-iwate.jp/",
@@ -43,15 +43,26 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "第65回岩手町芸術祭 展示部門",
-      "start": "2026-11-21",
-      "end": "2026-12-13",
-      "url": "https://ishigami-iwate.jp/7234",
+      "title": "令和8年度 石神の丘美術館 岩手町 小中学校・高校 絵画コンクール作品展",
+      "start": "2027-01-05",
+      "end": "2027-01-24",
+      "url": "https://ishigami-iwate.jp/7300",
       "kind": "special",
-      "summary": "町民の文化活動の成果を紹介する芸術祭の展示部門。企画ギャラリーで開催",
-      "recommend": "岩手町の人々が日ごろ育んできた文化活動の成果を、企画ギャラリーでまとめて見られる芸術祭の展示部門。地域に根ざした表現に触れられ、観覧は無料。",
+      "summary": "町内の小中学校・高校生の絵画コンクール応募261点をすべて展示",
+      "recommend": "「花とアートの森」や「わたしたちの町いわてまち」をテーマに描かれた児童・生徒の作品261点がずらりと並ぶ。町の子どもたちの視点で見る風景が楽しめ、観覧は無料。",
       "admission": "観覧無料",
       "adult_price": 0
+    },
+    {
+      "title": "タジキスタンの子どもたちの絵",
+      "start": "2027-01-05",
+      "end": "2027-01-24",
+      "url": "https://ishigami-iwate.jp/7310",
+      "kind": "special",
+      "summary": "日本ユーラシア協会岩手県連合会の協力で、タジキスタンの子どもたちの絵を紹介（ホール）",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
     }
   ],
   "adult_price": 300,

@@ -1,7 +1,7 @@
 {
   "id": "Q11666529",
-  "checked_at": "2026-12-11T06:30:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-18T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.iida-museum.org/",
@@ -58,17 +58,6 @@
       "adult_price": null
     },
     {
-      "title": "第26回　現代の創造展 ―南信州のアートを共に創る―",
-      "start": "2026-11-22",
-      "end": "2026-12-13",
-      "url": "https://www.iida-museum.org/",
-      "kind": "special",
-      "summary": "南信州で活動する作家たちの現代美術を紹介する恒例の公募・招待展",
-      "recommend": null,
-      "admission": "一般500円",
-      "adult_price": 500
-    },
-    {
       "title": "菱田春草常設展示 第64期「春草と家族の絆」",
       "start": "2026-11-22",
       "end": "2026-12-27",
@@ -80,7 +69,7 @@
       "adult_price": 310
     },
     {
-      "title": "文化トピック展示「伊那谷を訪れた人形師たち」",
+      "title": "文化トピック展示「伊那谷を訪れた人形遣いたち」",
       "start": "2026-11-22",
       "end": "2027-02-28",
       "url": "https://www.iida-museum.org/",

@@ -1,7 +1,7 @@
 {
   "id": "Q3789149",
-  "checked_at": "2026-12-12T11:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-18T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://mingeikan.or.jp/",
@@ -50,17 +50,6 @@
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "2026年度日本民藝館展 —新作工藝公募展—",
-      "start": "2026-11-22",
-      "end": "2026-12-17",
-      "url": "https://mingeikan.or.jp/special/ex202611/",
-      "kind": "special",
-      "summary": "日本各地で作られた新作工芸品を展示・販売する恒例の公募展",
-      "recommend": "日本各地から集まった新作工芸品を公募・展示する年次公募展。陶磁・染織・木漆工・金工など多彩なジャンルにわたり、民藝の精神を受け継ぐ現代作家の新作を一堂に見られる貴重な機会。",
-      "admission": "一般 1,500円",
-      "adult_price": 1500
-    },
     {
       "title": "創設90年記念 柳宗悦・蒐集物語",
       "start": "2027-01-06",

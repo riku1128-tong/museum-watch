@@ -1,7 +1,7 @@
 {
   "id": "Q11669713",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.takasaki.gunma.jp/site/tower/",
@@ -43,24 +43,13 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-12-28",
-      "to": "2027-01-04",
-      "reason": "年末年始"
+      "from": "2026-12-21",
+      "to": "2027-01-15",
+      "reason": "展示替え休館（年末年始 12/28〜1/4 を含む）"
     }
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "日本画の窓―旅する風景",
-      "start": "2026-10-17",
-      "end": "2026-12-20",
-      "url": "https://www.city.takasaki.gunma.jp/site/tower/95791.html",
-      "kind": "special",
-      "summary": "「旅」をテーマに、日本画に描かれた各地の風景を紹介する企画展",
-      "recommend": "収蔵する近現代の日本画から、旅先で出会った風景を描いた作品を厳選。画家が各地で捉えた光や空気感を、旅する気分で楽しめる構成になっている。",
-      "admission": "一般 500円（400円）",
-      "adult_price": 500
-    },
     {
       "title": "吉祥百景―祝いのこころ、日本のかたち",
       "start": "2027-01-16",

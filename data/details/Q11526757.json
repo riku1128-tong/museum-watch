@@ -1,16 +1,17 @@
 {
   "id": "Q11526757",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.city.nakatsugawa.lg.jp/museum/k/",
   "address": "〒508-0501 岐阜県中津川市山口1-15",
   "source_urls": [
     "https://www.city.nakatsugawa.lg.jp/museum/k/",
+    "https://www.city.nakatsugawa.lg.jp/museum/k/info/closed_yearend_newyear.html",
     "https://www.city.nakatsugawa.lg.jp/museum/k/info/index.html",
     "https://www.city.nakatsugawa.lg.jp/museum/k/exhibits/index.html",
-    "https://www.city.nakatsugawa.lg.jp/museum/k/exhibits/2026_3.html",
+    "https://www.city.nakatsugawa.lg.jp/museum/k/exhibits/2026_4.html",
     "https://www.city.nakatsugawa.lg.jp/museum/k/about/index.html"
   ],
   "regular_hours": [
@@ -35,21 +36,21 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-12-27",
-      "to": "2027-01-05",
-      "reason": "年末年始"
+      "from": "2026-12-23",
+      "to": "2027-01-06",
+      "reason": "年末年始（公式の休館のお知らせページ。トップは12/24〜1/5と表記が食い違う）"
     }
   ],
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "2026年度第Ⅲ期展「白馬―心の風景」",
-      "start": "2026-09-10",
-      "end": "2026-12-22",
-      "url": "https://www.city.nakatsugawa.lg.jp/museum/k/exhibits/2026_3.html",
+      "title": "2026年度第Ⅳ期展「秋彩―色づく季節」",
+      "start": "2027-01-07",
+      "end": "2027-03-14",
+      "url": "https://www.city.nakatsugawa.lg.jp/museum/k/exhibits/2026_4.html",
       "kind": "collection",
-      "summary": "唐招提寺障壁画の構想中に魁夷の心に現れた白馬をテーマとした「白い馬の見える風景」連作を紹介",
-      "recommend": "画伯が「心の祈り」と呼んだ静謐な風景の中に白馬が浮かぶ連作群。北欧や京都の情景と重なる独自の精神世界を、木曽路の静かな館でじっくり鑑賞できる",
+      "summary": "冬の訪れを前にした秋の色彩美を捉えた魁夷作品を紹介",
+      "recommend": "荘重で華麗な自然の生命の燃焼を秋に見出した魁夷が描く、儚くも力強い色彩の世界。冬を迎える直前の絢爛たる輝きを、版画作品でじっくり味わえる",
       "admission": "一般 330円",
       "adult_price": 330
     }
@@ -65,6 +66,6 @@
   ],
   "highlights": "日本を代表する風景画家・東山魁夷画伯が山口村（現中津川市）に寄贈したリトグラフや木版画などの版画作品を常設展示する館。「描くことは祈ることである」を信条とした画伯の芸術世界を、木曽路の入り口「道の駅 賤母」敷地内の静かな空間でじっくりと味わえる。",
   "closed_between_exhibitions": false,
-  "notes": "水曜休館（水曜が祝日の場合は開館し翌平日休館）。年末年始12/27〜1/5休館。展示室は「旧・山口村との関わりを軸に東山魁夷を紹介するコーナー」と「作品（おもにリトグラフ）展示コーナー」で構成。年数回の展示替えあり。第Ⅲ期展終了後（12/22以降）の次期展示の詳細は未確認。 2026-10-30 light巡回: 変更なし。 2026-11-13 light: 変更なし（トップに第Ⅱ期展の表記が残るが、展示ページは第Ⅲ期展）。 【2026-11-20 light】変更なし。 【2026-12-04 light】変更なし（展示ページは第Ⅲ期展、新着情報なし）。 【2026-12-12 light】変更なし（新着情報なし）。 【2026-12-18 light】トップ確認、新着情報なし、休館・時間の変更なし。",
+  "notes": "水曜休館（水曜が祝日の場合は開館し翌平日休館）。年末年始は、休館のお知らせページでは12/23〜1/6休館・1/7再開、トップでは12/24〜1/5と書かれ食い違うため、広い方の12/23〜1/6を採用。第Ⅲ期展は12/22終了、第Ⅳ期展は2027/1/7〜3/14。年数回の展示替えあり。 2026-12-25 full: 年末年始休館の更新と第Ⅳ期展を反映。展示替え期間（12/22〜1/6）は年末年始休館と重なる。",
   "confidence": "high"
 }

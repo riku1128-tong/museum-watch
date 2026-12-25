@@ -1,6 +1,6 @@
 {
   "id": "Q11663204",
-  "checked_at": "2026-12-18T09:00:00+09:00",
+  "checked_at": "2026-12-25T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -50,9 +50,9 @@
       "url": "https://spmoa.shizuoka.shizuoka.jp/exhibition/",
       "kind": "special",
       "summary": "開館40周年を記念し、静岡県立美術館を支えてきた寄贈コレクションを紹介する企画展",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null
+      "recommend": "寄贈で収蔵した作品を通して収集活動をふり返る展覧会。近年評価の高い石田徹也作品や、まだ全てを紹介しきれていない太田正樹コレクションのまとまった展示が見どころ。",
+      "admission": "一般 1,200円（当日）",
+      "adult_price": 1200
     }
   ],
   "adult_price": 500,

@@ -1,7 +1,7 @@
 {
   "id": "Q11558303",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://urasoe-artmuseum.jp/",
@@ -71,6 +71,17 @@
       "recommend": "市長賞などの受賞作30点を含む230点余りの、こどもたちの個性あふれる作品が並ぶ。基地内の小学校の児童による招待展示も予定されている。",
       "admission": "無料",
       "adult_price": 0
+    },
+    {
+      "title": "中山みどりフェルトアート展",
+      "start": "2027-03-06",
+      "end": "2027-04-25",
+      "url": "https://urasoe-artmuseum.jp/",
+      "kind": "special",
+      "summary": "フェルトアート作家・中山みどりの作品展（公式トップの予告）",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
     }
   ],
   "adult_price": 300,

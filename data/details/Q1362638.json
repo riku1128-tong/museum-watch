@@ -1,6 +1,6 @@
 {
   "id": "Q1362638",
-  "checked_at": "2026-12-18T09:00:00+09:00",
+  "checked_at": "2026-12-25T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -17,7 +17,6 @@
     "https://www.nact.jp/exhibition_special/"
   ],
   "regular_hours": [
-    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "open": "10:00", "close": "20:00", "last_entry": "19:30", "from": "2026-12-07", "to": "2026-12-12"},
     {"days": ["fri", "sat"], "open": "10:00", "close": "20:00", "last_entry": "19:30"},
     {"days": ["mon", "tue", "wed", "thu", "sun"], "open": "10:00", "close": "18:00", "last_entry": "17:30"}
   ],
@@ -26,9 +25,7 @@
   "special_closures": [
     {"from": "2026-12-28", "to": "2027-01-05", "reason": "年末年始"}
   ],
-  "special_openings": [
-    {"date": "2026-12-08", "open": "10:00", "close": "20:00", "note": "火曜だが開館（公式カレンダー・展覧会ページの記載）"}
-  ],
+  "special_openings": [],
   "exhibitions": [
     {
       "title": "少女漫画・インフィニティ　萩尾望都×山岸凉子×大和和紀 三人展",
@@ -39,56 +36,6 @@
       "summary": "萩尾望都・山岸凉子・大和和紀の約60年の創作を原画800点以上で紹介",
       "admission": "一般 2,200円",
       "adult_price": 2200
-    },
-    {
-      "title": "第51回　土日会展",
-      "start": "2026-12-09",
-      "end": "2026-12-21",
-      "url": "https://donichikai.jp/",
-      "kind": "other",
-      "summary": "土日会による公募展",
-      "admission": "一般 500円",
-      "adult_price": 500
-    },
-    {
-      "title": "Idemitsu Art Award展 2026",
-      "start": "2026-12-09",
-      "end": "2026-12-21",
-      "url": "https://www.idemitsu.com/jp/fun/art/index.html",
-      "kind": "other",
-      "summary": "出光興産によるアートアワードの入選作品展",
-      "admission": "一般 500円",
-      "adult_price": 500
-    },
-    {
-      "title": "第44回　白峰社書展",
-      "start": "2026-12-09",
-      "end": "2026-12-21",
-      "url": "http://www.hakuhousya.jp/",
-      "kind": "other",
-      "summary": "白峰社による書展",
-      "admission": "無料",
-      "adult_price": 0
-    },
-    {
-      "title": "第33回　雪舟国際美術協会展",
-      "start": "2026-12-09",
-      "end": "2026-12-20",
-      "url": "https://www.reijinsha.com/exhibition/2020/03/06/sesshu/",
-      "kind": "other",
-      "summary": "雪舟国際美術協会による公募展",
-      "admission": "無料",
-      "adult_price": 0
-    },
-    {
-      "title": "第55回　全書芸展",
-      "start": "2026-12-10",
-      "end": "2026-12-21",
-      "url": "https://www.z-shogei.co.jp/",
-      "kind": "other",
-      "summary": "全書芸による書の公募展",
-      "admission": "無料",
-      "adult_price": 0
     },
     {
       "title": "第75回記念　独立書展",
@@ -271,6 +218,46 @@
       "adult_price": 0
     },
     {
+      "title": "公募第67回　日本南画院展",
+      "start": "2027-03-17",
+      "end": "2027-03-29",
+      "url": "https://www.nact.jp/exhibition_public/",
+      "kind": "other",
+      "summary": "日本南画院による公募展",
+      "admission": "一般 700円",
+      "adult_price": 700
+    },
+    {
+      "title": "第80回　日本アンデパンダン展",
+      "start": "2027-03-17",
+      "end": "2027-03-29",
+      "url": "https://www.nact.jp/exhibition_public/",
+      "kind": "other",
+      "summary": "日本アンデパンダン展の公募展",
+      "admission": "一般 700円",
+      "adult_price": 700
+    },
+    {
+      "title": "第103回　白日会展",
+      "start": "2027-03-18",
+      "end": "2027-03-29",
+      "url": "https://www.nact.jp/exhibition_public/",
+      "kind": "other",
+      "summary": "白日会による公募展",
+      "admission": "一般 1,000円",
+      "adult_price": 1000
+    },
+    {
+      "title": "第2回　写展",
+      "start": "2027-03-20",
+      "end": "2027-03-28",
+      "url": "https://www.nact.jp/exhibition_public/",
+      "kind": "other",
+      "summary": "写真の公募展",
+      "admission": "無料",
+      "adult_price": 0
+    },
+    {
       "title": "第63回　創玄展",
       "start": "2027-03-04",
       "end": "2027-03-14",
@@ -288,6 +275,6 @@
     {"station": "六本木", "lines": "東京メトロ日比谷線・都営大江戸線", "exit": "日比谷線4a出口・大江戸線7出口", "walk_min": 5, "note": null}
   ],
   "highlights": "建築家・黒川紀章が手がけた最後の美術館で、大波のようにうねるガラスカーテンウォールが特徴。常設コレクションを持たず、国内最大級の展示スペースで多彩な企画展・公募展を開催するアートセンター",
-  "notes": "企画展会期中は毎週金・土曜20:00まで（通常18:00）、ルーヴル展の夜間開館で12/7〜12/12は全曜日20:00まで（2026-11-27 のお知らせ）。11/4（水）は11/3祝日開館の振替休館。公募展の観覧料・時間は団体ごとに異なる。常設コレクションが無いため館共通の adult_price は null（各展覧会の料金を参照）。 【2026-12-11 full】トップ・公募展一覧確認。会期終了の公募展を削除し、2027年3月上旬までに始まる公募展を追加。夜間開館の期間を公式お知らせの見出しに合わせて12/7〜12/12に修正。【2026-12-18 full】ルーヴル展は12/13で終了のため削除。年末年始休館の日付は今回のページでは読めず、前回の値を維持。次回企画展「ディーヴァ展」(2027-03-24〜07-19) は3か月先より後のため未登録。",
+  "notes": "企画展会期中は毎週金・土曜20:00まで（通常18:00）、ルーヴル展の夜間開館で12/7〜12/12は全曜日20:00まで（2026-11-27 のお知らせ）。11/4（水）は11/3祝日開館の振替休館。公募展の観覧料・時間は団体ごとに異なる。常設コレクションが無いため館共通の adult_price は null（各展覧会の料金を参照）。 【2026-12-11 full】トップ・公募展一覧確認。会期終了の公募展を削除し、2027年3月上旬までに始まる公募展を追加。夜間開館の期間を公式お知らせの見出しに合わせて12/7〜12/12に修正。【2026-12-18 full】ルーヴル展は12/13で終了のため削除。年末年始休館の日付は今回のページでは読めず、前回の値を維持。【2026-12-25 full】会期終了の公募展と12/7〜12/12の夜間開館を削除。少女漫画展ページで年末年始休館12/28〜1/5を確認。3月中旬開始の公募展4件を追加。次回企画展「ディーヴァ展」(2027-03-24〜07-19) は3か月先より後のため未登録。",
   "confidence": "high"
 }

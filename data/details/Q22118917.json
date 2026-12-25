@@ -1,7 +1,7 @@
 {
   "id": "Q22118917",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://sugimurajun.shiomo.jp/",
@@ -38,7 +38,7 @@
   "special_closures": [
     {
       "from": "2026-12-28",
-      "to": "2027-01-03",
+      "to": "2027-01-04",
       "reason": "年末年始休館"
     }
   ],
@@ -54,17 +54,6 @@
       "recommend": "「静物学者」と呼ばれた杉村惇の静物画と、東北美術展で河北賞に輝いた婦人像を間近に見られる常設展示。昭和レトロな館の空気とあわせて味わえる。",
       "admission": "一般 300円",
       "adult_price": 300
-    },
-    {
-      "title": "ナカムラクニオコレクション展　ニッポン近代洋画を読み解く —和製洋画の源流—",
-      "start": "2026-11-14",
-      "end": "2026-12-20",
-      "url": "https://sugimurajun.shiomo.jp/archives/14369",
-      "kind": "special",
-      "summary": "「和製洋画」の視点から日本近代洋画の形成過程を読み直す展覧会。ナカムラクニオ監修・コレクション展示",
-      "recommend": "「誰が何を学び、何を引き継いだか」という問いで日本近代洋画史を再構築する試み。ナカムラクニオ氏監修のもとコレクションと資料を通じて、地域文化に宿る洋画の系譜を体験する実践的な展覧会。",
-      "admission": null,
-      "adult_price": null
     }
   ],
   "adult_price": 300,

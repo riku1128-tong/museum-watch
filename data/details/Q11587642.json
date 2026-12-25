@@ -1,7 +1,7 @@
 {
   "id": "Q11587642",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.tonami-art-museum.jp/",
@@ -38,16 +38,6 @@
   "closed_weekdays": [],
   "holiday_rule": "open",
   "special_closures": [
-    {
-      "from": "2026-12-07",
-      "to": "2026-12-07",
-      "reason": "施設点検等（12月の休館日のお知らせ）"
-    },
-    {
-      "from": "2026-12-14",
-      "to": "2026-12-14",
-      "reason": "施設点検等（12月の休館日のお知らせ）"
-    },
     {
       "from": "2026-12-21",
       "to": "2026-12-22",
@@ -87,15 +77,15 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "第22回砺波市美術展",
-      "start": "2026-11-21",
-      "end": "2026-12-20",
-      "url": "https://www.tonami-art-museum.jp/archives/4791",
-      "kind": "special",
-      "summary": "砺波市民・在勤・在学者による日本画・洋画・彫刻・工芸・書・写真の公募展",
+      "title": "常設展 工芸の秀作／ロベール・ドアノー（写真）／黒田信一（洋画）",
+      "start": "2026-12-23",
+      "end": "2027-01-31",
+      "url": "https://www.tonami-art-museum.jp/archives/5066",
+      "kind": "collection",
+      "summary": "工芸の秀作、ロベール・ドアノーの写真、黒田信一の洋画の常設展",
       "recommend": null,
-      "admission": "観覧無料",
-      "adult_price": 0
+      "admission": "一般 210円",
+      "adult_price": 210
     },
     {
       "title": "つくろう！あそぼう！こどもびじゅつかん in winter",

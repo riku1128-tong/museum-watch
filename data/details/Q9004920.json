@@ -1,7 +1,7 @@
 {
   "id": "Q9004920",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.osaka-art-museum.jp/",
@@ -45,47 +45,10 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "躍動する明代の書－台北・何創時（かそうじ）コレクションの至宝",
-      "start": "2026-10-09",
-      "end": "2026-12-20",
-      "url": "https://www.osaka-art-museum.jp/special_exhibition/mindai",
-      "kind": "special",
-      "summary": "台北・何創時コレクションの明代の書82件を紹介する特別展",
-      "recommend": "明代中期から明末清初の書に焦点をあて、約9割の72件が日本初公開。個性あふれる筆墨の躍動を、台北の財団が集めた名品でたどれる。",
-      "admission": "一般 2,000円（前売 1,800円）",
-      "adult_price": 2000,
-      "closed_dates": [
-        "2026-10-13",
-        "2026-11-24"
-      ]
-    },
-    {
-      "title": "東アジアの金工品",
-      "start": "2026-10-09",
-      "end": "2026-12-20",
-      "url": "https://www.osaka-art-museum.jp/planned_exhibition/10412",
-      "kind": "collection",
-      "summary": null,
-      "recommend": null,
-      "admission": "一般 500円",
-      "adult_price": 500
-    },
-    {
-      "title": "明末清初　景徳鎮のやきもの",
-      "start": "2026-10-09",
-      "end": "2026-12-20",
-      "url": "https://www.osaka-art-museum.jp/planned_exhibition/10411",
-      "kind": "collection",
-      "summary": null,
-      "recommend": null,
-      "admission": "一般 500円",
-      "adult_price": 500
-    },
-    {
       "title": "アジアの彫刻",
-      "start": "2026-10-09",
-      "end": "2026-12-20",
-      "url": "https://www.osaka-art-museum.jp/planned_exhibition/10410",
+      "start": "2027-01-09",
+      "end": "2027-04-11",
+      "url": "https://www.osaka-art-museum.jp/planned_exhibition/10443",
       "kind": "collection",
       "summary": null,
       "recommend": null,
@@ -129,6 +92,6 @@
   ],
   "highlights": "天王寺公園内に建つ、国宝1件・重要文化財54件を含む約8,700件を所蔵する市立美術館。中国の書画・彫刻の世界的なコレクションと日本の古美術・工芸が柱で、旧住友家本邸跡という敷地も特徴。",
   "closed_between_exhibitions": false,
-  "notes": "2026-11-07 light: 特別展「円山応挙」(2027-02-06〜04-04)を追加。 企画展示は一般500円。特別展は別料金。特別展期間中も10/12・11/23の月曜祝日は開館、翌10/13・11/24は休館（規則どおり）。adult_price を企画展示の一般料金（500円）に更新。 2026-11-13 light: 変化なし。 2026-11-20 light: 変更なし。 2026-12-04 light: 変化なし（お知らせは採用情報のみ）。 2026-12-12 light: 変化なし。 2026-12-18 light: 変化なし。",
+  "notes": "2026-11-07 light: 特別展「円山応挙」(2027-02-06〜04-04)を追加。 企画展示は一般500円。特別展は別料金。特別展期間中も10/12・11/23の月曜祝日は開館、翌10/13・11/24は休館（規則どおり）。adult_price を企画展示の一般料金（500円）に更新。 2026-11-13 light: 変化なし。 2026-11-20 light: 変更なし。 2026-12-04 light: 変化なし（お知らせは採用情報のみ）。 2026-12-12 light: 変化なし。 2026-12-18 light: 変化なし。 2026-12-25: 終了した展示4件を削除し「アジアの彫刻」(2027-01-09〜)を追加。年末年始休館の日付は公式トップでは確認できず前回値のまま。",
   "confidence": "high"
 }

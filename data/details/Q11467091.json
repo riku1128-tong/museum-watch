@@ -1,7 +1,7 @@
 {
   "id": "Q11467091",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://hum-web.jp",
@@ -9,48 +9,28 @@
   "source_urls": [
     "https://hum-web.jp",
     "https://hum-web.jp/exhibition/",
-    "https://hum-web.jp/exhibition_collection/"
+    "https://hum-web.jp/exhibition_collection/",
+    "https://hum-web.jp/post-3456/"
   ],
   "regular_hours": [
     {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"],
       "open": "09:00",
       "close": "17:00",
       "last_entry": "16:30"
     }
   ],
-  "closed_weekdays": [
-    "mon"
-  ],
+  "closed_weekdays": ["mon"],
   "holiday_rule": "open_next_weekday_closed",
-  "special_closures": [],
-  "special_openings": [
+  "special_closures": [
     {
-      "date": "2026-12-07",
-      "note": "特別展開催中の第1月曜日（ファーストマンデー）開館"
+      "from": "2026-12-21",
+      "to": "2027-01-04",
+      "reason": "年末年始休館"
     }
   ],
+  "special_openings": [],
   "exhibitions": [
-    {
-      "title": "開館30周年記念 特別企画 歌川広重Ⅲ「江戸の名所風景」",
-      "start": "2026-11-17",
-      "end": "2026-12-20",
-      "url": "https://hum-web.jp/exhibition_collection/ukiyoe/",
-      "kind": "collection",
-      "summary": "歌川広重が最も多く手がけた江戸の名所風景を紹介する開館30周年記念の特別企画（浮世絵室）",
-      "recommend": "「東都名所」から晩年の大作「名所江戸百景」まで、広重が生涯描き続けた江戸の行楽地を通して、当時の人々の暮らしと広重の風景表現を味わえる。",
-      "admission": "一般400円（20名以上320円）",
-      "adult_price": 400
-    },
     {
       "title": "李朝陶磁―朝鮮時代のやきもの",
       "start": "2026-11-17",
@@ -63,35 +43,35 @@
       "adult_price": 400
     },
     {
-      "title": "NIGO®と半泥子",
-      "start": "2026-10-31",
-      "end": "2026-12-20",
-      "url": "https://hum-web.jp/exhibition/",
-      "kind": "special",
-      "summary": "ファッションデザイナーNIGO®が集めた川喜田半泥子の茶陶55点と、NIGO®自作の茶碗25点を展示",
-      "recommend": "茶の湯を通じて半泥子の茶陶に魅せられたNIGO®のコレクションと自作茶碗を並べ、時代を超えた作り手同士の対話を楽しめる。",
-      "admission": "一般1,500円（前売・20名以上1,300円）",
-      "adult_price": 1500
+      "title": "広重・国芳・国貞「東海道五十三対」Ⅰ",
+      "start": "2027-01-05",
+      "end": "2027-01-31",
+      "url": "https://hum-web.jp/exhibition_collection/ukiyoe/",
+      "kind": "collection",
+      "summary": "広重・国芳・国貞の浮世絵「東海道五十三対」を紹介（浮世絵室）",
+      "recommend": null,
+      "admission": "一般400円（20名以上320円）",
+      "adult_price": 400
     },
     {
-      "title": "萩焼 New Age",
-      "start": "2026-10-31",
-      "end": "2026-12-20",
-      "url": "https://hum-web.jp/exhibition/",
-      "kind": "special",
-      "summary": "40〜50代の萩焼作家5名（岡田泰、渋谷英一、田原崇雄、十六代坂倉新兵衛、三輪太郎）の作品を紹介",
-      "recommend": "伝統を受け継ぎながら新しい表現に挑む中堅作家5名の今を一度に見られる。萩焼の現在地と可能性を感じられる展示。",
-      "admission": "一般1,500円（前売・20名以上1,300円）",
-      "adult_price": 1500
+      "title": "山口県の伝統工芸Ⅰ―陶芸",
+      "start": "2027-01-05",
+      "end": "2027-05-16",
+      "url": "https://hum-web.jp/exhibition_collection/crafts/",
+      "kind": "collection",
+      "summary": "山口県の伝統工芸のうち陶芸を紹介",
+      "recommend": null,
+      "admission": "一般400円（20名以上320円）",
+      "adult_price": 400
     },
     {
-      "title": "現在形の陶芸 萩大賞展Ⅶ",
-      "start": "2026-10-31",
-      "end": "2026-12-20",
-      "url": "https://hum-web.jp/exhibition/",
-      "kind": "special",
-      "summary": "開館30周年記念。国内外から公募した現役陶芸家の作品による公募展",
-      "recommend": "歴史を尊重しつつ現代の感覚を取り入れた多彩な陶芸が集まる公募展。ジャンルにとらわれない造形の幅が見どころ。",
+      "title": "山口県の伝統工芸Ⅱ―金工・漆芸・赤間硯",
+      "start": "2027-01-05",
+      "end": "2027-05-16",
+      "url": "https://hum-web.jp/exhibition_collection/pottery/",
+      "kind": "collection",
+      "summary": "山口県の伝統工芸のうち金工・漆芸・赤間硯を紹介",
+      "recommend": null,
       "admission": "一般400円（20名以上320円）",
       "adult_price": 400
     }
@@ -109,6 +89,6 @@
   ],
   "highlights": "萩市出身の実業家・浦上敏朗氏のコレクションを核に1996年開館。浮世絵・東洋陶磁・陶芸工芸を中心に2,000点超のコレクションを誇り、丹下健三設計の本館と陶芸館を有する。ミシュラン・グリーンガイド・ジャポンで山口県内最高ランクの二つ星を獲得した名館。",
   "closed_between_exhibitions": false,
-  "notes": "月曜休館（祝日は開館し翌平日休館。特別展ページの休館日一覧に11/24(火)が含まれるため）。特別展開催中の第1月曜（ファーストマンデー）は開館（11/2・12/7）。コレクション展は10/14から次の展示が始まっており、10/16時点で「本日開館」のため、前回記載の10/13〜10/30休館は削除。特別展(10/31〜12/20)の休館日は11/9・11/16・11/24・11/30・12/14（規則どおり）。コレクション展観覧料：一般400円、学生250円、70歳以上・18歳以下・高校生は無料。特別展は一般1,500円（前売1,300円）、学生・70歳以上1,300円（1,100円）、18歳以下無料。 2026-12-11 light: トップ・お知らせに変化なし（開館9-17時、展示も同じ）。 2026-12-18 light: トップ・お知らせに変化なし（特別展・浮世絵は12/20まで、李朝陶磁は4/11まで）。",
+  "notes": "月曜休館（祝日は開館し翌平日休館）。特別展開催中の第1月曜（ファーストマンデー）は開館。コレクション展観覧料：一般400円、学生250円、70歳以上・18歳以下・高校生は無料。特別展は別料金。2026-12-25 full: 年末年始休館 2026/12/21〜2027/1/4（公式お知らせ 12/21）。特別展ページは「準備中」で次の特別展は未掲載。特別展(10/31〜12/20)と浮世絵「江戸の名所風景」は終了のため削除。2027/1/5からコレクション展3件（浮世絵・山口県の伝統工芸Ⅰ・Ⅱ）が始まる。",
   "confidence": "high"
 }

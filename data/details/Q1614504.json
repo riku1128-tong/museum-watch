@@ -1,6 +1,6 @@
 {
   "id": "Q1614504",
-  "checked_at": "2026-12-18T09:00:00+09:00",
+  "checked_at": "2026-12-25T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -27,6 +27,14 @@
       "open": "10:00",
       "close": "18:00",
       "last_entry": "17:30"
+    },
+    {
+      "days": [
+        "fri"
+      ],
+      "open": "10:00",
+      "close": "20:00",
+      "last_entry": "19:30"
     }
   ],
   "closed_weekdays": [

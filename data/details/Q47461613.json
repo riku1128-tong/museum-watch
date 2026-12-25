@@ -1,6 +1,6 @@
 {
   "id": "Q47461613",
-  "checked_at": "2026-12-18T09:00:00+09:00",
+  "checked_at": "2026-12-25T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -39,8 +39,33 @@
       "reason": "年末年始"
     }
   ],
-  "special_openings": [],
+  "special_openings": [
+    {
+      "date": "2027-01-26",
+      "open": "10:00",
+      "close": "16:00",
+      "note": "所蔵日本画展の会期中の臨時開館（通常は火曜休館）"
+    },
+    {
+      "date": "2027-02-02",
+      "open": "10:00",
+      "close": "16:00",
+      "note": "所蔵日本画展の会期中の臨時開館（通常は火曜休館）"
+    }
+  ],
   "exhibitions": [
+    {
+      "title": "所蔵日本画展　山景—冬から春へ—",
+      "start": "2027-01-09",
+      "end": "2027-02-07",
+      "url": "https://www.kuwayama-museum.jp/event2027010920270207/",
+      "kind": "special",
+      "summary": "冬の雪山から雪解け・新緑の春へ移る山の景色を描いた所蔵日本画の展示",
+      "recommend": "富士や里山を描いた掛け軸を中心に、冬から春へ移ろう山の姿をたどる。1月23日13時30分からはギャラリートークもあり、作品の見方を聞ける。",
+      "admission": "一般 800円",
+      "adult_price": 800,
+      "closed_weekdays": ["mon", "tue"]
+    }
   ],
   "adult_price": 1000,
   "free_days": [],

@@ -1,7 +1,7 @@
 {
   "id": "Q11375242",
-  "checked_at": "2026-12-18T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2026-12-25T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://insho-domoto.com/",
@@ -35,26 +35,21 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-09-24",
-      "to": "2026-10-14",
-      "reason": "展示替えのため臨時休館"
-    },
-    {
-      "from": "2026-12-28",
-      "to": "2027-01-04",
-      "reason": "年末年始休館"
+      "from": "2026-12-21",
+      "to": "2027-01-19",
+      "reason": "展示替えのため休館（年末年始12/28〜1/4を含む）"
     }
   ],
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "〈開館60周年記念〉特別企画展II モデルになったミューズたち",
-      "start": "2026-10-15",
-      "end": "2026-12-20",
-      "url": "https://insho-domoto.com/exhibitions/3041/",
+      "title": "〈開館60周年記念〉特別企画展Ⅲ めぐり逢うコレクション ―名品から新収蔵品まで―",
+      "start": "2027-01-20",
+      "end": "2027-03-22",
+      "url": "https://insho-domoto.com/exhibitions/3121/",
       "kind": "special",
-      "summary": "堂本印象が描いた女性像をテーマに、初公開作品も交えて紹介する開館60周年記念の特別展",
-      "recommend": "学生時代の花街の女性像から晩年の前衛的な表現まで、印象の60年にわたる女性描写の変遷を一堂に。初公開作品も含む規模展で、ミューズという視点から印象芸術の真髄に迫る。ギャラリートークや山のアトリエ限定公開も。",
+      "summary": "約2,600点の所蔵品から名品を選りすぐり、新収蔵品も公開する開館60周年記念展",
+      "recommend": "デビュー作《深草》や戦後の抽象表現を示す《交響》、屏風作品など代表作に加え、近年加わった新収蔵品も初めて並ぶ。開館60周年にふさわしく、印象芸術の歩みを所蔵品でたどれる。",
       "admission": "一般 600円",
       "adult_price": 600
     }

@@ -1,6 +1,6 @@
 {
  "id": "Q11585933",
- "checked_at": "2026-12-18T09:00:00+09:00",
+ "checked_at": "2026-12-25T09:00:00+09:00",
  "check_mode": "light",
  "operating_status": "operating",
  "status_note": null,
@@ -36,14 +36,19 @@
  "holiday_rule": "open",
  "special_closures": [
   {
-   "from": "2026-12-14",
-   "to": "2026-12-18",
-   "reason": "展示替えのため休館"
-  },
-  {
    "from": "2026-12-28",
    "to": "2027-01-04",
    "reason": "年末年始休館"
+  },
+  {
+   "from": "2027-01-12",
+   "to": "2027-01-12",
+   "reason": "祝日の翌日（公式トップの休館日案内）"
+  },
+  {
+   "from": "2027-02-12",
+   "to": "2027-02-12",
+   "reason": "公式トップの休館日案内"
   }
  ],
  "special_openings": [],

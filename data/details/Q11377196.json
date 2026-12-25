@@ -1,6 +1,6 @@
 {
   "id": "Q11377196",
-  "checked_at": "2026-12-18T09:00:00+09:00",
+  "checked_at": "2026-12-25T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -10,7 +10,8 @@
     "https://www.city.imabari.ehime.jp/museum/kono/",
     "https://www.city.imabari.ehime.jp/museum/kono/event/",
     "https://www.city.imabari.ehime.jp/museum/kono/access/",
-    "https://www.city.imabari.ehime.jp/museum/kono/collection/"
+    "https://www.city.imabari.ehime.jp/museum/kono/collection/",
+    "https://www.city.imabari.ehime.jp/museum/kono/event/event.html?p=1997"
   ],
   "regular_hours": [
     {
@@ -34,21 +35,21 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-12-29",
-      "to": "2027-01-03",
-      "reason": "年末年始"
+      "from": "2026-12-28",
+      "to": "2027-01-04",
+      "reason": "年末年始（お知らせ「年末年始の休館日のお知らせ」12/28〜1/4）"
     }
   ],
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "第39回石蘭会書展",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "url": "https://www.city.imabari.ehime.jp/museum/kono/event/kashikaijo.html?p=2088",
-      "kind": "other",
-      "summary": "石蘭会による書展（貸会場）",
-      "recommend": null,
+      "title": "今治市河野美術館　館蔵品名品展",
+      "start": "2026-04-25",
+      "end": "2027-03-14",
+      "url": "https://www.city.imabari.ehime.jp/museum/kono/event/event.html?p=1997",
+      "kind": "special",
+      "summary": "今治市指定文化財を中心とする館蔵の名品展。書翰・屏風など。期間中に展示替え",
+      "recommend": "今治市指定文化財61点を中心に、館が所蔵する名品を展示替えしながら紹介する。第二・三期は55点（うち40点が市指定文化財）で、戦国武将の書翰や狩野永徳の屏風などが並ぶ。",
       "admission": "一般 310円",
       "adult_price": 310
     },
@@ -59,6 +60,40 @@
       "url": "https://www.city.imabari.ehime.jp/museum/kono/event/kashikaijo.html?p=2089",
       "kind": "other",
       "summary": "八和田絵画教室の作品展（貸会場）",
+      "recommend": null,
+      "admission": "一般 310円",
+      "adult_price": 310
+    },
+    {
+      "title": "令和8年度　第14回　愛媛県立今治工業高等学校　繊維デザイン科　卒業制作展",
+      "start": "2027-01-16",
+      "end": "2027-01-19",
+      "url": "https://www.city.imabari.ehime.jp/museum/kono/event/kashikaijo.html?p=2121",
+      "kind": "other",
+      "summary": "今治工業高校繊維デザイン科の卒業制作展（貸会場。1/18休館）",
+      "recommend": null,
+      "admission": "一般 310円",
+      "adult_price": 310,
+      "closed_dates": ["2027-01-18"]
+    },
+    {
+      "title": "第36回今治水彩展",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "url": "https://www.city.imabari.ehime.jp/museum/kono/event/kashikaijo.html?p=2123",
+      "kind": "other",
+      "summary": "水彩画の公募・会員展（貸会場）",
+      "recommend": null,
+      "admission": "一般 310円",
+      "adult_price": 310
+    },
+    {
+      "title": "今治市高齢者趣味の作品展",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "url": "https://www.city.imabari.ehime.jp/museum/kono/event/kashikaijo.html?p=2122",
+      "kind": "other",
+      "summary": "高齢者の趣味の作品展（貸会場）",
       "recommend": null,
       "admission": "一般 310円",
       "adult_price": 310

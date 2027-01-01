@@ -1,7 +1,7 @@
 {
   "id": "Q11543551",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.yokosuka-moa.jp/",
@@ -107,7 +107,7 @@
       "title": "開館20周年記念 ジブリパーク展 来てみなけりゃ、わからない。",
       "start": "2027-02-11",
       "end": "2027-05-14",
-      "url": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270211-1027.html",
+      "url": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270211-1026.html",
       "kind": "special",
       "summary": "開館20周年記念の企画展。会場は地階展示室と展示ギャラリー",
       "recommend": null,

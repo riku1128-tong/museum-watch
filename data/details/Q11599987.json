@@ -1,7 +1,7 @@
 {
   "id": "Q11599987",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.nichido-museum.or.jp/",
@@ -82,6 +82,17 @@
       "recommend": null,
       "admission": "大人1,300円",
       "adult_price": 1300
+    },
+    {
+      "title": "高橋まゆみ人形展　拝啓、お元気ですか。",
+      "start": "2027-03-06",
+      "end": "2027-05-09",
+      "url": "https://www.nichido-museum.or.jp/event-2/",
+      "kind": "special",
+      "summary": "人形作家・高橋まゆみの人形展",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
     },
     {
       "title": "フランス館 常設展示（印象派・エコール・ド・パリ）",

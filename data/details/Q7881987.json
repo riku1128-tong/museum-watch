@@ -1,7 +1,7 @@
 {
   "id": "Q7881987",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://y-pam.jp/",
@@ -9,55 +9,42 @@
   "source_urls": [
     "https://y-pam.jp/",
     "https://y-pam.jp/info/",
-    "https://y-pam.jp/exhibition/",
+    "https://y-pam.jp/special/realism/",
     "https://y-pam.jp/exhibition_collection/"
   ],
   "regular_hours": [
     {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"],
       "open": "09:00",
       "close": "17:00",
       "last_entry": "16:30"
     }
   ],
-  "closed_weekdays": [
-    "mon"
-  ],
+  "closed_weekdays": ["mon"],
   "closed_nth_weekdays": [],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
-    {
-      "from": "2026-10-13",
-      "to": "2026-11-16",
-      "reason": "展示替え"
-    },
     {
       "from": "2026-12-21",
       "to": "2027-01-07",
       "reason": "年末年始"
     }
   ],
-  "special_openings": [],
+  "special_openings": [
+    {"date": "2027-03-01", "note": "月曜だが特別展開催のため開館"},
+    {"date": "2027-03-23", "note": "特別展開催中は火曜も開館"}
+  ],
   "exhibitions": [
     {
       "title": "超絶リアリズム絵画　ホキ美術館所蔵名品展",
       "start": "2027-02-09",
       "end": "2027-03-28",
-      "url": "https://y-pam.jp/exhibition/",
+      "url": "https://y-pam.jp/special/realism/",
       "kind": "special",
       "summary": "ホキ美術館所蔵の写実絵画の名品を紹介する特別展",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null
+      "recommend": "写実絵画を専門に収集するホキ美術館の所蔵品から厳選。野田弘志や森本草介ら巨匠から若手まで、時間をかけて描き込まれた現代日本の写実表現を間近で味わえる。",
+      "admission": "一般 1,600円",
+      "adult_price": 1600
     },
     {
       "title": "第3期 雲谷派の系譜",
@@ -66,7 +53,7 @@
       "url": "https://y-pam.jp/exhibition_collection/",
       "kind": "collection",
       "summary": "コレクション展。雲谷派の系譜をたどる",
-      "recommend": null,
+      "recommend": "萩藩の画家・生駒等寿の生誕400年にあたる年度の展示。萩や岩国の雲谷派の絵師たちに光を当て、江戸時代の防長地域に広がった画風をたどれる。",
       "admission": "一般 400円",
       "adult_price": 400
     },
@@ -77,7 +64,7 @@
       "url": "https://y-pam.jp/exhibition_collection/",
       "kind": "collection",
       "summary": "コレクション展。香月泰男と松田正平を1960〜70年代に焦点を当てて紹介",
-      "recommend": null,
+      "recommend": "シリーズの締めくくりとして、香月泰男晩年の「シベリア・シリーズ」と、同じ時期の松田正平の透明感ある絵肌を並べて見比べられる。",
       "admission": "一般 400円",
       "adult_price": 400
     },
@@ -88,7 +75,7 @@
       "url": "https://y-pam.jp/exhibition_collection/",
       "kind": "collection",
       "summary": "コレクション展。山口ゆかりの画家を中心に明治〜昭和初期の洋画を紹介",
-      "recommend": null,
+      "recommend": "日本の洋画の黎明期を示す作品に加え、山口ゆかりの画家が明治から昭和10年代に描いた作品を通して、近代洋画の歩みを地域の目線で追える。",
       "admission": "一般 400円",
       "adult_price": 400
     }
@@ -97,22 +84,11 @@
   "free_days": [],
   "free_rules": [],
   "access": [
-    {
-      "station": "山口",
-      "lines": "JR山口線",
-      "exit": null,
-      "walk_min": 15
-    },
-    {
-      "station": "新山口",
-      "lines": "JR山陽本線・JR宇部線",
-      "exit": null,
-      "walk_min": null,
-      "note": "新山口駅から防長バス山口方面行きで約30〜40分「美術館前」下車"
-    }
+    {"station": "山口", "lines": "JR山口線", "exit": null, "walk_min": 15},
+    {"station": "新山口", "lines": "JR山陽本線・JR宇部線", "exit": null, "walk_min": null, "note": "新山口駅から防長バス山口方面行きで約30〜40分「美術館前」下車"}
   ],
   "highlights": "山口市の亀山公園に隣接する山口県の代表的な美術館。香月泰男・佐伯祐三ら郷土ゆかりの作家の洋画・日本画・工芸などを収蔵し、テーマ別のコレクション展とともに国内外の大型巡回展を積極的に開催する。緑に囲まれた静かな立地と充実した常設コレクションが魅力。",
   "closed_between_exhibitions": false,
-  "notes": "月曜休館（祝日・振替休日の場合は開館し翌火曜休館。ただし特別展開催時は火曜も開館）。現在は展示替えで2026-10-13〜11-16休館（公式の休館期間一覧による）。特別展開催中は火曜開館。観覧料はコレクション展が一般400円（70歳以上・18歳以下は無料）、特別展は展覧会ごと（山口県美術展覧会の料金はページに記載なし）。旧URL（www.yma-web.jp）はy-pam.jpに変更済み。 2026-11-07 full確認: 休館期間（10/13〜11/16）・開館時間・展示とも変更なし。 2026-11-13 full確認: 休館期間（10/13〜11/16、12/21〜1/7）・開館時間・展示とも変更なし。 2026-11-20 light: 変化なし（コレクション展第2期11/17-12/20、県美展11/26-12/13、トップ表示は9-17時で開館）。 2026-12-04 light: 変化なし（トップで本日9-17時開館、展示も同じ）。お知らせに「超絶リアリズム ホキ美術館所蔵名品展」の関連トーク（2027/2/20・3/6）あり、会期は未確認のため未登録。 2026-12-11 light: 変化なし（トップで本日開館9-17時、展示も同じ、新着なし）。 2026-12-18 full: 県美展は12/13終了のため削除。展覧会ページで「超絶リアリズム絵画 ホキ美術館所蔵名品展」(2027/2/9〜3/28)を確認し追加（料金未掲載）。開催中の特別展は「準備中」。 2026-12-25 full: 第2期コレクション展は12/20終了のため削除。第3期（1/8〜）3件を追加。休館12/21〜1/7は変更なし。",
+  "notes": "月曜休館（祝日・振替休日の場合は開館し翌火曜休館。ただし特別展開催時は火曜も開館）。休館期間は公式の利用案内の一覧による（12/21〜1/7）。コレクション展は一般400円（70歳以上・18歳以下は無料）。旧URL（www.yma-web.jp）はy-pam.jpに変更済み。2027-01-02 full: 特別展ホキ美術館名品展の料金（一般1,600円）と休館日（月曜。3/1・3/22は開館）を特別展ページで確認。",
   "confidence": "high"
 }

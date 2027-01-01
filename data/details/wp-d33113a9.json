@@ -1,6 +1,6 @@
 {
   "id": "wp-d33113a9",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -21,7 +21,9 @@
     "https://www.shinagawa-culture.or.jp/o-art/access.html",
     "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2026.11.html",
     "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2026.12.html",
-    "https://www.shinagawa-culture.or.jp/o-art/event/schedule/_2027.1.html"
+    "https://www.shinagawa-culture.or.jp/o-art/event/schedule/_2027.1.html",
+    "https://www.shinagawa-culture.or.jp/o-art/event/schedule/_2027.2.html",
+    "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2027.3.html"
   ],
   "regular_hours": [
     {
@@ -112,7 +114,15 @@
         {"days": ["sat", "sun", "mon", "tue"], "open": "11:00", "close": "17:00", "from": "2027-01-30", "to": "2027-02-02"},
         {"days": ["wed"], "open": "11:00", "close": "15:00", "from": "2027-02-03", "to": "2027-02-03"}
       ]
-    }
+    },
+    {"title": "空間映像研究ゼミ2026年度成果展", "start": "2027-02-05", "end": "2027-02-10", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/_2027.2.html", "kind": "other", "summary": "ゼミの成果展（論文・写真・映像）", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "第一美術協会東京支部展", "start": "2027-02-12", "end": "2027-02-17", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/_2027.2.html", "kind": "other", "summary": "第一美術協会東京支部の作品展", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "東京猫美術展2027", "start": "2027-02-19", "end": "2027-02-24", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/_2027.2.html", "kind": "other", "summary": "猫を題材にした絵画などの展覧会", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "MARCESTEL", "start": "2027-02-25", "end": "2027-03-03", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2027.3.html", "kind": "other", "summary": "絵画と工芸の展覧会", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "深見まさ子展・悠久へのプロローグ", "start": "2027-03-05", "end": "2027-03-10", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2027.3.html", "kind": "other", "summary": "深見まさ子の油彩・ミクストメディア・彫刻", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "木版千花（多摩美術大学木版画教室OB会）作品展", "start": "2027-03-12", "end": "2027-03-17", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2027.3.html", "kind": "other", "summary": "多摩美術大学木版画教室OB会の木版画展", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "写真展『海で逢いたい』vol.30", "start": "2027-03-19", "end": "2027-03-24", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2027.3.html", "kind": "other", "summary": "海をテーマにした写真展の第30回", "recommend": null, "admission": "無料", "adult_price": 0},
+    {"title": "『METAL ELEMENT』日本と台湾・時代を超えて繋ぐ金属の語らい", "start": "2027-03-26", "end": "2027-03-31", "url": "https://www.shinagawa-culture.or.jp/o-art/event/schedule/2027.3.html", "kind": "other", "summary": "日本と台湾の金属工芸を紹介する展覧会", "recommend": null, "admission": "無料", "adult_price": 0}
   ],
   "closed_between_exhibitions": true,
   "highlights": "品川区文化振興事業団が運営する大崎ニューシティ内の美術館。JR大崎駅から徒歩2分という好立地で、版画・書道・絵画などの団体展から企画展まで年間を通じて多彩な展覧会を開催する。しながわ区民芸術祭の主会場でもあり、地域の芸術文化の発信と交流の場となっている。",

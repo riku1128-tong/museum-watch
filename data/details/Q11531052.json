@@ -1,6 +1,6 @@
 {
   "id": "Q11531052",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
@@ -36,11 +36,6 @@
   ],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
-    {
-      "from": "2026-12-22",
-      "to": "2026-12-22",
-      "reason": "特別休館日"
-    },
     {
       "from": "2026-12-28",
       "to": "2027-01-04",

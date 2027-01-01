@@ -1,7 +1,7 @@
 {
   "id": "Q1362638",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.nact.jp/",
@@ -27,6 +27,17 @@
   ],
   "special_openings": [],
   "exhibitions": [
+    {
+      "title": "ディーヴァ展",
+      "start": "2027-03-24",
+      "end": "2027-07-19",
+      "url": "https://www.nact.jp/exhibition_special/2027/diva2027/",
+      "kind": "special",
+      "summary": null,
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
     {
       "title": "少女漫画・インフィニティ　萩尾望都×山岸凉子×大和和紀 三人展",
       "start": "2026-10-28",

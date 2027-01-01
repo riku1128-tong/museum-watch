@@ -1,6 +1,6 @@
 {
   "id": "Q11524090",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -8,32 +8,18 @@
   "address": "〒163-1403 東京都新宿区西新宿3-20-2",
   "source_urls": [
     "https://www.operacity.jp/ag/",
-    "https://www.operacity.jp/ag/information/",
-    "https://www.operacity.jp/ag/exh303/j/visitus.php",
-    "https://www.operacity.jp/topics/detail.php?id=940",
-    "https://www.museum.or.jp/event/125740",
-    "https://www.tokyoartbeat.com/events/-/Seeds-and-Roots-How-to-Cultivate-a-City/92-D81763/2026-10-17"
+    "https://www.operacity.jp/ag/exh306/j/visitus.php",
+    "https://www.operacity.jp/ag/information/"
   ],
   "regular_hours": [
     {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"],
       "open": "11:00",
       "close": "19:00",
       "last_entry": "18:30"
     }
   ],
-  "closed_weekdays": [
-    "mon"
-  ],
+  "closed_weekdays": ["mon"],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [],
   "special_openings": [],
@@ -46,8 +32,32 @@
       "kind": "special",
       "summary": "フィンランド・デザインの巨匠カイ・フランクの企画展（月曜休館、3/22は開館、2/14全館休館）",
       "recommend": null,
-      "admission": "一般 1,800円（1,600円前売）",
+      "admission": "一般 1,800円",
       "adult_price": 1800,
+      "closed_dates": ["2027-02-14"]
+    },
+    {
+      "title": "収蔵品展089 寺田コレクションより：物質的恍惚",
+      "start": "2027-01-16",
+      "end": "2027-03-22",
+      "url": "https://www.operacity.jp/ag/exh306/j/visitus.php",
+      "kind": "collection",
+      "summary": "寺田コレクションによる収蔵品展。カイ・フランク展と同時開催",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null,
+      "closed_dates": ["2027-02-14"]
+    },
+    {
+      "title": "project N 105 菅原果歩",
+      "start": "2027-01-16",
+      "end": "2027-03-22",
+      "url": "https://www.operacity.jp/ag/exh306/j/visitus.php",
+      "kind": "other",
+      "summary": "若手作家を紹介するproject Nの菅原果歩展。カイ・フランク展と同時開催",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null,
       "closed_dates": ["2027-02-14"]
     }
   ],
@@ -65,6 +75,6 @@
   ],
   "highlights": "京王新線・初台駅直結の東京オペラシティビル内に位置するコンテンポラリーアートの拠点。常設展なく企画展のみで運営し、国内外の現代美術家の意欲作を紹介する。同時開催の収蔵品展（寺田コレクション）とproject N（若手アーティスト個展）も見どころ。展示替え期間中は休館。",
   "closed_between_exhibitions": true,
-  "notes": "月曜休館（祝日の場合は翌火曜）、展示替期間中・年末年始・全館休館日（2月第2日曜日、8月第1日曜日）休館。「種と根っこ」（2026-10-17〜12-20）と同時に収蔵品展088・project N 104も開催。各同時開催展の公式URLは JS 描画で読めず詳細は未確認。「種と根っこ」の入場料は Tokyo Art Beat の記載。年末年始の具体的な日付は未確認。最寄駅（初台駅）は WebSearch で確認（公式アクセスページは 404）。常設コレクション展示なし・企画展のみの運営のため adult_price（館共通）は null。 2026-11-20 light: 変化なし。次回展は公式サイトが JS 描画で読めず未登録。 2026-12-04 light: トップ再確認、変化なし（次回展は未掲載）。 2026-12-11 light: トップ再確認、開館時間・休館日・展覧会に変化なし。次回展は一覧ページへのリンクのみで未登録。 2026-12-18 light: トップ確認、変化なし。次回展「カイ・フランク展」(2027/1/16-3/22、公式プレスPDFのタイトルと検索結果から。観覧料・年末年始の日付は未確認)を追加。 2026-12-25 full: 「種と根っこ」・収蔵品展088・project N 104は12/20終了のため削除。カイ・フランク展の公式ページで会期1/16〜3/22・月曜休館(3/22は開館)・2/14全館休館・一般1,800円（前売1,600円）を確認。同時開催の収蔵品展089・project N 105は会期未掲載のため未登録。年末年始の具体日付は公式に無く未登録。",
+  "notes": "月曜休館（祝日の場合は翌火曜）、展示替期間中・年末年始・全館休館日（2月第2日曜日、8月第1日曜日）休館。年末年始の具体日付は公式に無く未登録（1/16の次回展まで展示替え休館）。2027-01-02 full: カイ・フランク展の開催概要ページで会期・時間・休館日・料金と同時開催2展（収蔵品展089・project N 105、同時開催のため同じ会期として登録）を確認。",
   "confidence": "medium"
 }

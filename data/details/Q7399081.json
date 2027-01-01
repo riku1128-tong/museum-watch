@@ -1,6 +1,6 @@
 {
   "id": "Q7399081",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
@@ -61,6 +61,17 @@
       "kind": "collection",
       "summary": "所蔵作品から「平山郁夫 祈りの心」「佐藤忠良 はじめての彫刻鑑賞」「樂直入 黒の世界」を紹介",
       "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "第17回こども絵画コンクール優秀作品展",
+      "start": "2027-03-09",
+      "end": "2027-03-28",
+      "url": "https://www.sagawa-artmuseum.or.jp/plan/2026/12/17.html",
+      "kind": "special",
+      "summary": "「夢」をテーマにした子ども絵画コンクールの入賞・入選作75点",
+      "recommend": "全国から寄せられた1,416点のなかから選ばれた75点を展示。未就学児から小学生まで、それぞれの「夢」が豊かな色づかいで描かれ、子どもの想像力の伸びやかさを楽しめる。",
       "admission": null,
       "adult_price": null
     }

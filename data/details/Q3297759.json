@@ -1,7 +1,7 @@
 {
   "id": "Q3297759",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.ishibi.pref.ishikawa.jp/",
@@ -27,6 +27,23 @@
       "open": "09:30",
       "close": "18:00",
       "last_entry": "17:30"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun",
+        "holiday"
+      ],
+      "open": "09:30",
+      "close": "17:30",
+      "last_entry": "17:00",
+      "from": "2027-01-04",
+      "to": "2027-02-28"
     }
   ],
   "closed_weekdays": [],
@@ -96,6 +113,61 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-4-2-3-3-3-3-3-2-2/",
       "kind": "collection",
       "summary": "館蔵の絵画・彫刻の優品を紹介するコレクション展示",
+      "recommend": null,
+      "admission": "一般 370円",
+      "adult_price": 370
+    },
+    {
+      "title": "石川県の天神画像",
+      "start": "2027-02-11",
+      "end": "2027-03-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+      "kind": "collection",
+      "summary": "前田育徳会尊経閣文庫分館の特別展示。石川県の天神画像を紹介",
+      "recommend": null,
+      "admission": "一般 370円",
+      "adult_price": 370
+    },
+    {
+      "title": "前田家の天神信仰と文房具",
+      "start": "2027-02-11",
+      "end": "2027-03-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+      "kind": "collection",
+      "summary": "前田育徳会尊経閣文庫分館で前田家の天神信仰と文房具を紹介",
+      "recommend": null,
+      "admission": "一般 370円",
+      "adult_price": 370
+    },
+    {
+      "title": "優品選",
+      "start": "2027-02-11",
+      "end": "2027-03-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+      "kind": "collection",
+      "summary": "絵画・彫刻のコレクション展示",
+      "recommend": null,
+      "admission": "一般 370円",
+      "adult_price": 370
+    },
+    {
+      "title": "彫刻のファッション",
+      "start": "2027-02-11",
+      "end": "2027-03-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+      "kind": "collection",
+      "summary": "彫刻のコレクション展示",
+      "recommend": null,
+      "admission": "一般 370円",
+      "adult_price": 370
+    },
+    {
+      "title": "透かして見よう、工芸",
+      "start": "2027-02-11",
+      "end": "2027-03-24",
+      "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+      "kind": "collection",
+      "summary": "工芸のコレクション展示",
       "recommend": null,
       "admission": "一般 370円",
       "adult_price": 370

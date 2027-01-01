@@ -1,6 +1,6 @@
 {
   "id": "Q9004920",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -11,7 +11,10 @@
     "https://www.osaka-art-museum.jp/information",
     "https://www.osaka-art-museum.jp/planned_exhibition",
     "https://www.osaka-art-museum.jp/special_exhibition/mindai",
-    "https://www.osaka-art-museum.jp/access"
+    "https://www.osaka-art-museum.jp/access",
+    "https://www.osaka-art-museum.jp/info/10445",
+    "https://www.osaka-art-museum.jp/planned_exhibition/nightmuseum",
+    "https://www.osaka-art-museum.jp/special_exhibition/10344"
   ],
   "regular_hours": [
     {
@@ -28,7 +31,17 @@
       "open": "09:30",
       "close": "17:00",
       "last_entry": "16:30"
-    }
+    },
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-01-15", "to": "2027-01-15"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-01-22", "to": "2027-01-23"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-01-29", "to": "2027-01-30"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-02-06", "to": "2027-02-06"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-02-12", "to": "2027-02-13"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-02-19", "to": "2027-02-19"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-02-26", "to": "2027-02-27"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-03-05", "to": "2027-03-06"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-03-12", "to": "2027-03-13"},
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "19:00", "last_entry": "18:30", "from": "2027-03-19", "to": "2027-03-19"}
   ],
   "closed_weekdays": [
     "mon"
@@ -37,9 +50,9 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-12-28",
-      "to": "2027-01-04",
-      "reason": "年末年始"
+      "from": "2026-12-21",
+      "to": "2027-01-08",
+      "reason": "年末年始休館（美術館本館）"
     }
   ],
   "special_openings": [],
@@ -50,8 +63,8 @@
       "end": "2027-04-11",
       "url": "https://www.osaka-art-museum.jp/planned_exhibition/10443",
       "kind": "collection",
-      "summary": null,
-      "recommend": null,
+      "summary": "館が所蔵する中国石窟の仏像などアジアの彫刻コレクション",
+      "recommend": "雲岡・天龍山・龍門など中国の代表的な石窟の仏像や、銘文を持つ基準作がそろう。世界に知られる館蔵の彫刻コレクションを、企画展示の料金でじっくり見られる。",
       "admission": "一般 500円",
       "adult_price": 500
     },
@@ -62,9 +75,10 @@
       "url": "https://www.osaka-art-museum.jp/special_exhibition/10344",
       "kind": "special",
       "summary": "円山応挙の特別展。前期2/6〜3/7、後期3/9〜4/4で展示替え",
-      "recommend": null,
-      "admission": null,
-      "adult_price": null
+      "recommend": "大乗寺の障壁画を中心に、応挙の初期から晩年までをたどる。写生に根ざした描写だけでなく、部屋全体をひとつの世界に仕立てる空間づくりの妙を味わえるのが見どころ。",
+      "admission": "一般 2,100円",
+      "adult_price": 2100,
+      "closed_dates": ["2027-03-23"]
     },
     {
       "title": "ベトナムと海のやきもの　―青い文様の陶磁にみる海上交易―",
@@ -72,8 +86,8 @@
       "end": "2027-04-11",
       "url": "https://www.osaka-art-museum.jp/planned_exhibition/vietnam",
       "kind": "collection",
-      "summary": null,
-      "recommend": null,
+      "summary": "14世紀頃から作られたベトナム青花を通して海上交易をみる特集展示",
+      "recommend": "ホイアン沈船から引き揚げられた陶磁に、舛田コレクションや町田市立博物館の優品が加わる。青い文様を見比べながら、海を渡ったやきものの交易の広がりを感じられる。",
       "admission": "一般 500円",
       "adult_price": 500
     }
@@ -92,6 +106,6 @@
   ],
   "highlights": "天王寺公園内に建つ、国宝1件・重要文化財54件を含む約8,700件を所蔵する市立美術館。中国の書画・彫刻の世界的なコレクションと日本の古美術・工芸が柱で、旧住友家本邸跡という敷地も特徴。",
   "closed_between_exhibitions": false,
-  "notes": "2026-11-07 light: 特別展「円山応挙」(2027-02-06〜04-04)を追加。 企画展示は一般500円。特別展は別料金。特別展期間中も10/12・11/23の月曜祝日は開館、翌10/13・11/24は休館（規則どおり）。adult_price を企画展示の一般料金（500円）に更新。 2026-11-13 light: 変化なし。 2026-11-20 light: 変更なし。 2026-12-04 light: 変化なし（お知らせは採用情報のみ）。 2026-12-12 light: 変化なし。 2026-12-18 light: 変化なし。 2026-12-25: 終了した展示4件を削除し「アジアの彫刻」(2027-01-09〜)を追加。年末年始休館の日付は公式トップでは確認できず前回値のまま。",
+  "notes": "2026-11-07 light: 特別展「円山応挙」(2027-02-06〜04-04)を追加。 企画展示は一般500円。特別展は別料金。特別展期間中も10/12・11/23の月曜祝日は開館、翌10/13・11/24は休館（規則どおり）。adult_price を企画展示の一般料金（500円）に更新。 2026-11-13 light: 変化なし。 2026-11-20 light: 変更なし。 2026-12-04 light: 変化なし（お知らせは採用情報のみ）。 2026-12-12 light: 変化なし。 2026-12-18 light: 変化なし。 2026-12-25: 終了した展示4件を削除し「アジアの彫刻」(2027-01-09〜)を追加。年末年始休館の日付は公式トップでは確認できず前回値のまま。 2027-01-02 full: お知らせ(info/10445)で本館の年末年始休館は2026/12/21〜2027/1/8と確認し修正。1/15〜3/19の指定日はナイトミュージアムで19時まで。円山応挙展は3/22開館・3/23休館、一般2,100円。",
   "confidence": "high"
 }

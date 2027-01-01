@@ -1,6 +1,6 @@
 {
   "id": "Q11522528",
-  "checked_at": "2026-12-18T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
@@ -8,7 +8,9 @@
   "address": "〒761-3110 香川県香川郡直島町字倉浦1390",
   "source_urls": [
     "https://benesse-artsite.jp/art/lee-ufan.html",
-    "https://benesse-artsite.jp/en/art/lee-ufan.html"
+    "https://benesse-artsite.jp/en/art/lee-ufan.html",
+    "https://benesse-artsite.jp/en/news/20260630-3559.html",
+    "https://www.tokyoartbeat.com/venues/-/lee-ufan-museum"
   ],
   "regular_hours": [
     {
@@ -31,7 +33,13 @@
   ],
   "closed_nth_weekdays": [],
   "holiday_rule": "open_next_weekday_closed",
-  "special_closures": [],
+  "special_closures": [
+    {
+      "from": "2027-01-12",
+      "to": "2027-01-18",
+      "reason": "定期メンテナンス休館"
+    }
+  ],
   "special_openings": [],
   "exhibitions": [
     {
@@ -59,6 +67,6 @@
   ],
   "highlights": "安藤忠雄設計の半地下建物が海と山に囲まれた直島の谷あいに立ち、建物正面の柱の彫刻と建築が呼応する。「もの派」の中心的存在・李禹煥が70年代から手がけた絵画と彫刻を、自然の地形と建築が一体となった空間の中で体感できる。",
   "closed_between_exhibitions": false,
-  "notes": "李禹煥の作品を安藤忠雄設計の建築・自然とともに恒久展示する美術館（企画展は行わない）。観覧料はオンライン購入1,200円／窓口購入1,400円（adult_priceは窓口価格）。15歳以下無料。年末年始の休館日は公式サイトに具体的な日付の記載がなく確認できなかった（開館カレンダー要確認）。 2026-10-23: 公式サイトが503で読めず、既存内容を維持(確認日のみ更新)。 2026-10-30 light: 変化なし（公式トップ読めた）。 2026-11-07 light: 変化なし。 2026-11-13 確認: 変化なし。 2026-11-20 light: 変化なし。 2026-12-04 light: 変化なし。 2026-12-12 light: 変化なし。",
+  "notes": "李禹煥の作品を安藤忠雄設計の建築・自然とともに恒久展示する美術館（企画展は行わない）。観覧料はオンライン購入1,200円／窓口購入1,400円（adult_priceは窓口価格）。15歳以下無料。年末年始の休館日は公式サイトに具体的な日付の記載がなく確認できなかった（開館カレンダー要確認）。 2026-10-23: 公式サイトが503で読めず、既存内容を維持(確認日のみ更新)。 2026-10-30 light: 変化なし（公式トップ読めた）。 2026-11-07 light: 変化なし。 2026-11-13 確認: 変化なし。 2026-11-20 light: 変化なし。 2026-12-04 light: 変化なし。 2026-12-12 light: 変化なし。 2027-01-02 light: 公式サイトは不正アクセス対応で停止中(503)。公式お知らせ(2026-06-30付)の検索抜粋で定期メンテナンス休館1/12〜1/18を確認し追加。開館時間・定休日はTokyo Art Beatで確認(料金表記は古いため既存値を維持)。",
   "confidence": "medium"
 }

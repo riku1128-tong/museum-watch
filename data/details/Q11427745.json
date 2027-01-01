@@ -1,23 +1,24 @@
 {
   "id": "Q11427745",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.horimuseum.jp",
-  "address": "〒461-0018 名古屋市東区主税町4丁目2",
+  "address": "〒461-0018 名古屋市東区主税町四丁目4番2",
   "source_urls": [
-    "https://www.horimuseum.jp"
+    "https://www.horimuseum.jp",
+    "https://www.horimuseum.jp/20270122_hujitaten.pdf",
+    "https://www.nagoya-info.jp/event/detail/1352/",
+    "https://www.nagoya-info.jp/event/detail/1462/"
   ],
   "regular_hours": [
     {
       "days": [
-        "tue",
-        "wed",
-        "thu",
         "fri",
         "sat",
-        "sun"
+        "sun",
+        "holiday"
       ],
       "open": "13:00",
       "close": "17:00",
@@ -25,10 +26,19 @@
     }
   ],
   "closed_weekdays": [
-    "mon"
+    "mon",
+    "tue",
+    "wed",
+    "thu"
   ],
-  "holiday_rule": "open_next_weekday_closed",
-  "special_closures": [],
+  "holiday_rule": "open",
+  "special_closures": [
+    {
+      "from": "2027-01-01",
+      "to": "2027-01-03",
+      "reason": "年末年始"
+    }
+  ],
   "special_openings": [],
   "exhibitions": [
     {
@@ -38,6 +48,39 @@
       "url": "https://www.horimuseum.jp",
       "kind": "special",
       "summary": "洋画家・三岸節子（1905-1999）の生誕120周年を記念する回顧展",
+      "recommend": "館の所蔵品を中心とした三岸節子の油彩約40点で、苦難を越えて独自の表現を切り拓いた歩みをたどれる。夫の洋画家・三岸好太郎の作品も数点あわせて並び、二人の画業を見比べられる。",
+      "admission": "一般 1,000円",
+      "adult_price": 1000
+    },
+    {
+      "title": "藤田嗣治と、海を渡った画家たち展",
+      "start": "2027-01-22",
+      "end": "2027-05-30",
+      "url": "https://www.horimuseum.jp/20270122_hujitaten.pdf",
+      "kind": "special",
+      "summary": "藤田嗣治の初期から晩年の作品と、主に戦前のパリで活躍した日本人画家の作品を展示",
+      "recommend": "乳白色の画面と細い線描でパリ画壇に地位を築いた藤田の画業を、初期から晩年まで通して見られる。同じ時代にパリへ渡った日本人画家の作品と並べ、エコール・ド・パリの空気を味わえる。",
+      "admission": "一般 1,000円",
+      "adult_price": 1000
+    },
+    {
+      "title": "三岸節子コレクション展",
+      "start": "2027-01-22",
+      "end": "2027-05-30",
+      "url": "https://www.horimuseum.jp/20270122_hujitaten.pdf",
+      "kind": "collection",
+      "summary": "三岸節子の作品約20点を展示する常設展",
+      "recommend": null,
+      "admission": "一般 1,000円",
+      "adult_price": 1000
+    },
+    {
+      "title": "加山又造と春の訪れ",
+      "start": "2027-01-22",
+      "end": "2027-05-30",
+      "url": "https://www.horimuseum.jp/20270122_hujitaten.pdf",
+      "kind": "collection",
+      "summary": "加山又造・東山魁夷・伊東深水などの日本画10数点を展示する常設展",
       "recommend": null,
       "admission": "一般 1,000円",
       "adult_price": 1000
@@ -48,15 +91,15 @@
   "free_rules": [],
   "access": [
     {
-      "station": "栄",
-      "lines": "名古屋市営地下鉄東山線",
-      "exit": null,
+      "station": "高岳",
+      "lines": "名古屋市営地下鉄桜通線",
+      "exit": "2番出口",
       "walk_min": 15,
-      "note": "名古屋駅から市バス・名鉄バスで約5分"
+      "note": "市バス・名鉄バス（基幹2号）「清水口」または「白壁」下車徒歩5分"
     }
   ],
   "highlights": "ハイテックグループ創業者・堀榮次の美術コレクションを公開するため2006年に開館。日本画、洋画、書、彫刻など幅広い作品を収蔵・展示する、名古屋市東区の私設美術館。",
   "closed_between_exhibitions": false,
-  "notes": "休館日は月曜・祝日の翌日・月末日。11/3（月・祝）にギャラリートーク開催予定の記載があり、月曜祝日は開館し翌日（火）休館のパターンを確認。holiday_rule: open_next_weekday_closed に修正。公式サイトがShift-JIS文字化けのため展覧会の紹介文は読めず。15名以上の団体は事前申込で休館日も開館可。 【2026-11-07 light】11/8(日)はイベント(JAZZコンサート)のため10:00開館。10/31〜11/23の開館日は「歩こう!文化のみちクイズラリー」参加で特別観覧料300円（無料ではない）。 2026-11-13 light: 変化なし（過去の特別開館時間・休館を削除）。 2026-11-20 light確認: 変更なし。 2026-12-04 light: 文字化けのため一部読み取り不完全だが、開館時間・三岸節子展（〜2027/1/17）に変更なし。 2026-12-12 light: 文字化けで一部のみ判読。開館13:00〜17:00・会期〜2027/1/17に変更なし。12/19(土)16:00〜クリスマスコンサート（完売）の告知あり。 2026-12-18 light: 文字化けで一部のみ判読。13:00〜17:00・三岸節子展（〜2027/1/17）に変更なし。年末年始の休館日は読めず未登録。終わった11/24・11/30の休館を special_closures から削除。",
-  "confidence": "medium"
+  "notes": "開館日は金・土・日・祝日のみ。祝日を除く月〜木曜と資料整理日・夏季休暇・年末年始(1/1〜1/3)は休館。2027年1月30日(土)13:30〜15:00に講演会（定員70名、展覧会の観覧券が必要）。公式トップは文字化けのため一部のみ判読（2027年の最終開館は12/27との記載あり）。 2027-01-02 full: 展覧会チラシPDFと名古屋市観光情報で開館日が金土日祝のみと確認し、以前の「月曜のみ定休」を訂正。次回の藤田嗣治展(1/22〜5/30)を追加。",
+  "confidence": "high"
 }

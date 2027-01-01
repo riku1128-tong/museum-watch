@@ -1,7 +1,7 @@
 {
  "id": "Q11385099",
- "checked_at": "2026-12-25T09:00:00+09:00",
- "check_mode": "light",
+ "checked_at": "2027-01-02T09:00:00+09:00",
+ "check_mode": "full",
  "operating_status": "operating",
  "status_note": null,
  "official_url": "https://www.sanobi.or.jp/",
@@ -9,49 +9,26 @@
  "source_urls": [
   "https://www.sanobi.or.jp/",
   "https://www.sanobi.or.jp/guidance/",
-  "https://www.sanobi.or.jp/exhibition/machida-naoko_2026/",
+  "https://www.sanobi.or.jp/exhibition/?y=2026",
+  "https://www.sanobi.or.jp/information/collectionroom/",
   "https://www.sanobi.or.jp/exhibition/haibara_2026/"
  ],
  "regular_hours": [
   {
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri",
-    "sat",
-    "sun",
-    "holiday"
-   ],
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"],
    "open": "10:00",
    "close": "17:00",
    "last_entry": "16:30"
   }
  ],
- "closed_weekdays": [
-  "thu"
- ],
+ "closed_weekdays": ["thu"],
  "holiday_rule": "open",
  "special_closures": [
-  {
-   "from": "2026-12-21",
-   "to": "2027-01-07",
-   "reason": "年末年始休館"
-  },
-  {
-   "from": "2027-02-15",
-   "to": "2027-02-19",
-   "reason": "展示替え等（榛原展ページに記載）"
-  }
+  {"from": "2026-12-21", "to": "2027-01-07", "reason": "年末年始休館"},
+  {"from": "2027-02-15", "to": "2027-02-19", "reason": "展示替え等（榛原展ページに記載）"}
  ],
  "special_openings": [
-  {
-   "date": "2027-02-11",
-   "open": "10:00",
-   "close": "17:00",
-   "note": "木曜だが開館（榛原展ページに記載）"
-  }
+  {"date": "2027-02-11", "open": "10:00", "close": "17:00", "note": "木曜だが開館（榛原展ページに記載）"}
  ],
  "exhibitions": [
   {
@@ -64,29 +41,28 @@
    "recommend": "歴代当主が一流の画家に依頼した意匠をもとに、明治から昭和初期の千代紙やぽち袋、肉筆画を紹介。粋なデザインと職人技が生んだ和紙の世界が見どころ。",
    "admission": "一般・大学生 1,400円",
    "adult_price": 1400
+  },
+  {
+   "title": "変わり塗の拵",
+   "start": "2027-01-08",
+   "end": "2027-02-14",
+   "url": "https://www.sanobi.or.jp/information/collectionroom/",
+   "kind": "collection",
+   "summary": "常設展示室のテーマ展示。刀の拵に施されたさまざまな変わり塗の技法を紹介",
+   "recommend": "刀の外装である拵に凝らされた変わり塗の技に注目できる常設展示室のテーマ展示。刀身だけでなく、鞘を彩る漆の表現の幅広さを見比べて楽しめる。",
+   "admission": null,
+   "adult_price": null
   }
  ],
  "adult_price": null,
  "access": [
-  {
-   "station": "三島田町",
-   "lines": "伊豆箱根鉄道駿豆線",
-   "exit": null,
-   "walk_min": 5,
-   "note": null
-  },
-  {
-   "station": "三島",
-   "lines": "JR東海道線・東海道新幹線",
-   "exit": "南口",
-   "walk_min": null,
-   "note": "東海バス「佐野美術館」行乗車10分、または徒歩20分（南へ1.3km）"
-  }
+  {"station": "三島田町", "lines": "伊豆箱根鉄道駿豆線", "exit": null, "walk_min": 5, "note": null},
+  {"station": "三島", "lines": "JR東海道線・東海道新幹線", "exit": "南口", "walk_min": null, "note": "東海バス「佐野美術館」行乗車10分、または徒歩20分（南へ1.3km）"}
  ],
  "highlights": "昭和41年（1966）開館、刀剣・武器・武具の名品コレクションで知られる美術館。庭園「隆泉苑」を有し、館内には重要文化財の大日如来坐像（常設）も。",
  "closed_between_exhibitions": false,
  "free_days": [],
  "free_rules": [],
- "notes": "休館日は「木曜日（祝日の場合は開館）、年末年始、展示替期間など」。10/22は休館日で10/24から開館。年末年始の日程は公式に記載なし。入館料は展覧会ごとに異なる。 2026-11-20 light: 変化なし。 2026-12-12 light: トップ確認、変化なし（開館10:00-17:00、猫展〜12/20、榛原展2027/1/8〜）。 12/25 full: トップに「2026.12.21 Mon – 2027.01.07 Thu 年末年始休館」、「1/8から開館」。猫展は12/20終了、開催中の展覧会なし。榛原展は2027/1/8〜。 2026-12-04 light: トップ確認、変化なし。",
- "confidence": "medium"
+ "notes": "休館日は「木曜日（祝日の場合は開館）、年末年始、展示替期間など」。年末年始休館は12/21〜1/7（公式トップ）、1/8から開館。入館料は展覧会ごとに異なる。8/1は創立者誕生日で無料。 2027-01-02 full: 常設展示室のテーマ展示「変わり塗の拵」(1/8〜2/14)を追加。",
+ "confidence": "high"
 }

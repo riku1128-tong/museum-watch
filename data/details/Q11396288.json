@@ -1,6 +1,6 @@
 {
   "id": "Q11396288",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
@@ -34,11 +34,6 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-11-24",
-      "to": "2026-11-24",
-      "reason": "休館日（祝日の翌日）"
-    },
-    {
       "from": "2026-12-15",
       "to": "2027-01-03",
       "reason": "展示替え・年末年始休館"
@@ -47,6 +42,16 @@
       "from": "2027-01-12",
       "to": "2027-01-12",
       "reason": "休館日（祝日の翌日）"
+    },
+    {
+      "from": "2027-02-12",
+      "to": "2027-02-12",
+      "reason": "休館日"
+    },
+    {
+      "from": "2027-02-24",
+      "to": "2027-02-24",
+      "reason": "休館日"
     }
   ],
   "special_openings": [],
@@ -63,6 +68,17 @@
       "adult_price": 0,
       "closed_weekdays": [],
       "closed_dates": []
+    },
+    {
+      "title": "絵本作家　降矢なな原画展",
+      "start": "2027-01-30",
+      "end": "2027-03-21",
+      "url": "https://www.city.kariya.lg.jp/museum/exhibition/schedule/1023294.html",
+      "kind": "special",
+      "summary": "スロバキア在住の絵本作家・降矢ななの原画展。15作品・約350点を書籍とともに紹介",
+      "recommend": "『めっきらもっきら　どおん　どん』でデビューした降矢ななの原画を約350点展示。作品ごとに使い分ける画材や技法、子どもを夢中にさせる画面づくりを間近で見比べられる。",
+      "admission": "一般500円",
+      "adult_price": 500
     }
   ],
   "adult_price": 0,

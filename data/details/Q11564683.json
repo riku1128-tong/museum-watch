@@ -1,7 +1,7 @@
 {
   "id": "Q11564683",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://www.shigamuseum.jp/",
@@ -37,16 +37,6 @@
   ],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
-    {
-      "from": "2026-11-24",
-      "to": "2026-12-08",
-      "reason": "臨時休館（展示替え）"
-    },
-    {
-      "from": "2026-12-17",
-      "to": "2026-12-21",
-      "reason": "臨時休館（展示替え）"
-    },
     {
       "from": "2026-12-28",
       "to": "2027-01-04",

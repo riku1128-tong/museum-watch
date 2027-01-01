@@ -1,6 +1,6 @@
 {
   "id": "Q11375242",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -10,6 +10,7 @@
     "https://insho-domoto.com/",
     "https://insho-domoto.com/information/",
     "https://insho-domoto.com/access/",
+    "https://insho-domoto.com/exhibitions/",
     "https://insho-domoto.com/exhibitions/3041/"
   ],
   "regular_hours": [

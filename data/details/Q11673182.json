@@ -1,6 +1,6 @@
 {
   "id": "Q11673182",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -33,11 +33,6 @@
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
-      "from": "2026-11-30",
-      "to": "2026-12-05",
-      "reason": "展示替え休館"
-    },
-    {
       "from": "2026-12-28",
       "to": "2027-01-04",
       "reason": "年末年始休館"
@@ -55,6 +50,17 @@
   ],
   "special_openings": [],
   "exhibitions": [
+    {
+      "title": "墨友誌鑑賞欄作品展",
+      "start": "2027-01-20",
+      "end": "2027-01-27",
+      "url": "https://www.town.takanabe.lg.jp/museum/939.html",
+      "kind": "special",
+      "summary": "墨友誌の鑑賞欄作品を展示するギャラリー展",
+      "recommend": null,
+      "admission": "無料",
+      "adult_price": 0
+    },
     {
       "title": "ギャラリー展「第28回 高鍋町美術協会展」",
       "start": "2027-01-20",

@@ -1,61 +1,29 @@
 {
   "id": "Q3297769",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "light",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://kmma.jp/",
   "address": "〒804-0024 北九州市戸畑区西鞘ヶ谷町21番1号",
   "source_urls": [
+    "https://www.city.kitakyushu.lg.jp/contents/v308_00005.html",
+    "https://www.artagenda.jp/museum/detail/588",
     "https://kmma.jp/",
     "https://kmma.jp/visitor/honkan/guide",
-    "https://kmma.jp/visit/access/",
-    "https://kmma.jp/exhibition/the-shinhanga/",
-    "https://kmma.jp/exhibition/collection2-photograph/",
-    "https://kmma.jp/collection/"
+    "https://kmma.jp/visit/access/"
   ],
   "regular_hours": [
-    {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
-      "open": "09:30",
-      "close": "17:30",
-      "last_entry": "17:00"
-    }
+    {"days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"], "open": "09:30", "close": "17:30", "last_entry": "17:00"}
   ],
-  "closed_weekdays": [
-    "mon"
-  ],
+  "closed_weekdays": ["mon"],
   "closed_nth_weekdays": [],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
-    {
-      "from": "2026-12-28",
-      "to": "2027-01-04",
-      "reason": "年末年始休館"
-    }
+    {"from": "2026-12-28", "to": "2027-01-04", "reason": "年末年始休館"}
   ],
   "special_openings": [],
   "exhibitions": [
-    {
-      "title": "コレクション展Ⅱ 特集 フォトグラフ",
-      "start": "2026-08-29",
-      "end": "2026-12-27",
-      "url": "https://kmma.jp/exhibition/collection2-photograph/",
-      "kind": "collection",
-      "summary": "写真を切り口に所蔵品を紹介。石川直樹ら新収蔵写真作品のほか、ドガ《マネとマネ夫人像》・モネ《睡蓮》・バスキア《消防士》などの名品も展示",
-      "recommend": "写真という視点から8,400点の所蔵品を横断的に構成。大辻清司によるドキュメント写真から瑛九のフォトグラム、さらにドガやモネ、バスキアなど常設の名品を一度に見られる充実の展示。",
-      "admission": "一般 300円（20名以上 240円）",
-      "adult_price": 300
-    },
     {
       "title": "大・松尾スズキ展　－松尾スズキの脳内観光－",
       "start": "2026-12-15",
@@ -64,7 +32,7 @@
       "kind": "special",
       "summary": "北九州出身の松尾スズキの絵画など約300点を、故郷で初披露する展覧会",
       "recommend": "劇作家・俳優として知られる松尾スズキが、コロナ禍に本格再開した絵画制作の成果を展観。初個展の作品に新作を加えた約300点で、キャラクターの背景に広がる物語を楽しめる。",
-      "admission": "一般 1,500円（前売・20名以上 1,200円）",
+      "admission": "一般 1,500円（前売 1,200円）",
       "adult_price": 1500
     }
   ],
@@ -72,23 +40,11 @@
   "free_days": [],
   "free_rules": [],
   "access": [
-    {
-      "station": "戸畑",
-      "lines": "JR鹿児島本線",
-      "exit": null,
-      "walk_min": null,
-      "note": "戸畑駅バス停より北九州市営バス7M番「北九州市立美術館」下車"
-    },
-    {
-      "station": "小倉",
-      "lines": "JR鹿児島本線・新幹線",
-      "exit": null,
-      "walk_min": null,
-      "note": "小倉駅入口バス停より北九州市営バス7M番「北九州市立美術館」下車"
-    }
+    {"station": "戸畑", "lines": "JR鹿児島本線", "exit": null, "walk_min": null, "note": "戸畑駅バス停より北九州市営バス7M番「北九州市立美術館」下車"},
+    {"station": "小倉", "lines": "JR鹿児島本線・新幹線", "exit": null, "walk_min": null, "note": "小倉駅入口バス停より北九州市営バス7M番「北九州市立美術館」下車"}
   ],
   "highlights": "昭和49年（1974）に西日本の公立美術館の先駆けとして設立。国内外の近現代美術を主軸に絵画・彫刻・版画など約8,000点を収蔵し、ドガ、モネ、バスキアらの名品を常設展で公開。充実した企画展も国内外から注目を集める北九州の文化拠点。",
   "closed_between_exhibitions": false,
-  "notes": "年末年始休館（具体的な日付は公式サイトに記載なし）。分館（小倉リバーウォーク北九州5F）は現在休止中。THE 新版画展は10/24（土）に夜間特別開館（〜20:00、入館19:30まで）あり。 【2026-11-13 full】新版画展は11/8で終了。臨時休館の告知なし。年末年始休館は12/28〜1/4（松尾スズキ展ページに記載）。1/11(月・祝)は開館、1/12休館。 【2026-11-20 light】県展北九州展（11/18〜11/23、本館）を追加。開館時間・休館日に変更なし。 【2026-11-27 full】県展北九州展は終了のため削除。トップで展示・休館日に変更なし。 【2026-12-04 light】トップ確認。時間・休館日・展覧会に変更なし（アネックス市民ギャラリーは貸出中止、分館は休止中）。 【2026-12-18 light】トップ確認。変更なし（松尾スズキ展12/15開幕、12/17夜間工事の告知のみ）。 【2026-12-25 light】トップ確認。変更なし（12/24付「年末年始の休館日について」あり、日付は12/28〜1/4で登録済みのまま。次のコレクション展Ⅲは2027/1/23〜で3か月以内だが詳細未読のため未登録）。",
-  "confidence": "high"
+  "notes": "分館（小倉リバーウォーク北九州5F）は休止中。1/11(月・祝)は開館し1/12休館。2027-01-02 full: 公式サイト kmma.jp は接続タイムアウト。北九州市の公式ページで松尾スズキ展の会期・時間・休館日を確認。コレクション展Ⅱは12/27で終了のため削除。コレクション展Ⅲ（1/23開始とされる）は会期を確認できず未登録。",
+  "confidence": "medium"
 }

@@ -1,6 +1,6 @@
 {
   "id": "Q1614504",
-  "checked_at": "2026-12-25T09:00:00+09:00",
+  "checked_at": "2027-01-02T09:00:00+09:00",
   "check_mode": "full",
   "operating_status": "operating",
   "status_note": null,
@@ -9,37 +9,24 @@
   "source_urls": [
     "https://www.sompo-museum.org/",
     "https://www.sompo-museum.org/exhibitions/schedule/",
-    "https://www.sompo-museum.org/exhibitions/2025/albertmarquet/",
-    "https://www.sompo-museum.org/visit/"
+    "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/",
+    "https://www.sompo-museum.org/exhibitions/2025/face2027/"
   ],
   "regular_hours": [
     {
-      "days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun",
-        "holiday"
-      ],
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun", "holiday"],
       "open": "10:00",
       "close": "18:00",
       "last_entry": "17:30"
     },
     {
-      "days": [
-        "fri"
-      ],
+      "days": ["fri"],
       "open": "10:00",
       "close": "20:00",
       "last_entry": "19:30"
     }
   ],
-  "closed_weekdays": [
-    "mon"
-  ],
+  "closed_weekdays": ["mon"],
   "holiday_rule": "open_next_weekday_closed",
   "special_closures": [
     {
@@ -51,43 +38,36 @@
   "special_openings": [],
   "exhibitions": [
     {
-      "title": "生誕130年 東郷青児展",
+      "title": "生誕130年　東郷青児展",
       "start": "2027-01-09",
       "end": "2027-02-21",
       "url": "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/",
       "kind": "special",
-      "summary": "新宿西口のSOMPO美術館旧名の由来・東郷青児の生誕130年記念展。甘美な女性像で知られる洋画家の画業を総覧",
-      "recommend": "ゴッホ《ひまわり》の所蔵でも知られるSOMPO美術館の旧館名の由来、東郷青児の生誕130年記念展。洋画家として独自の甘美な女性像を描き続けた画業を総覧する機会。",
+      "summary": "当館の設立に深く関わった洋画家・東郷青児の回顧展。絵画約100点と装幀などの商業デザインを紹介",
+      "recommend": "代表作《望郷》をはじめ、初期の前衛的な作品から晩年まで過去最大級の約100点の絵画が並びます。本の装幀や挿絵、菓子のパッケージなど商業デザインの仕事もあわせて楽しめます。",
       "admission": "一般 1,600円（当日券）",
       "adult_price": 1600
+    },
+    {
+      "title": "FACE展2027",
+      "start": "2027-03-06",
+      "end": "2027-03-28",
+      "url": "https://www.sompo-museum.org/exhibitions/2025/face2027/",
+      "kind": "special",
+      "summary": "公募コンテストFACEの入選・受賞作品展。前回の受賞作家を招く「絵画のゆくえ」を併設",
+      "recommend": "年齢や所属を問わず全国から応募された新進作家の入選・受賞作が一堂に並びます。来場者の投票で決まるオーディエンス賞があり、前回の受賞作家の新作・近作もまとめて見られます。",
+      "admission": null,
+      "adult_price": null
     }
   ],
   "adult_price": null,
   "access": [
-    {
-      "station": "新宿",
-      "lines": "JR各線",
-      "exit": "西口",
-      "walk_min": 5,
-      "note": null
-    },
-    {
-      "station": "新宿",
-      "lines": "東京メトロ丸ノ内線",
-      "exit": null,
-      "walk_min": 5,
-      "note": null
-    },
-    {
-      "station": "西新宿",
-      "lines": "東京メトロ丸ノ内線",
-      "exit": "C13出口",
-      "walk_min": 6,
-      "note": null
-    }
+    {"station": "新宿", "lines": "JR各線", "exit": "西口", "walk_min": 5, "note": null},
+    {"station": "新宿", "lines": "東京メトロ丸ノ内線", "exit": null, "walk_min": 5, "note": null},
+    {"station": "西新宿", "lines": "東京メトロ丸ノ内線", "exit": "C13出口", "walk_min": 6, "note": null}
   ],
   "highlights": "「この街には《ひまわり》がある」をコンセプトに掲げる新宿西口の企画展専門美術館。ゴッホ《ひまわり》をアジアで唯一所蔵することで知られ、東郷青児（旧館名の由来）の作品約240点も収蔵。常設展示はなく年数回の特別展で国内外の近現代美術を紹介する。",
   "closed_between_exhibitions": true,
-  "notes": "休館日は「月曜日（祝日・振替休日の場合は開館し翌平日休）、展示替期間／年末年始」。常設展は無く企画展ごとの料金のみのため館の adult_price は null。「FACE展2027」（2027/3/6〜）は3か月超先のため exhibitions には入れていない。台風等で JR 計画運休時は臨時休館の場合あり。マルケ展終了（12/13）後〜東郷青児展開始（1/9）まで展示替え休館。 2026-10-30: お知らせは学芸員募集等のみで変更なし。 2026-11-07 light: 変更なし。 2026-11-13 light: 変更なし。 2026-12-18: マルケ展は12/13終了。公式トップに「1月8日まで休館」とあり12/14〜1/8を休館に登録。東郷青児展は1/9開幕。 2026-11-20 light: トップ・お知らせ確認。マルケ展継続、休館・時間の変更なし（11/6 アソビュー関連、10/16 2027年度展覧会決定のお知らせのみ）。",
+  "notes": "休館日は「月曜日（祝日・振替休日の場合は開館し翌平日休）、展示替期間／年末年始」。東郷青児展中は1/11開館・1/12休館。常設展は無く企画展ごとの料金のみのため館の adult_price は null。台風等で JR 計画運休時は臨時休館の場合あり。2027-01-02 full: 公式トップの「1月8日まで休館」を再確認。3か月以内となった FACE展2027（3/6〜3/28、観覧料は未掲載）を追加。",
   "confidence": "high"
 }

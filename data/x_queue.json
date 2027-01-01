@@ -1,128 +1,128 @@
 [
  {
   "no": 1,
-  "at": "2026-12-27T12:00:00+09:00",
+  "at": "2027-01-03T12:00:00+09:00",
   "slot": "noon",
-  "museum": "Q2655386",
-  "key": "ending:1e91a58a67",
+  "museum": "Q11589817",
+  "key": "ending:713fd01931",
   "kind": "ending",
-  "text": "【本日最終日】\n「松本哲男展」\n栃木県立美術館（栃木県）\n12/27（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/1e91a58a67.html?utm_source=x&utm_medium=social&utm_campaign=ending"
+  "text": "【本日最終日】\n「いのちの惑星（ほし）」\n神戸北野美術館（兵庫県）\n1/3（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/713fd01931.html?utm_source=x&utm_medium=social&utm_campaign=ending"
  },
  {
   "no": 2,
-  "at": "2026-12-27T19:00:00+09:00",
+  "at": "2027-01-03T19:00:00+09:00",
   "slot": "evening",
-  "museum": "Q3329563",
-  "key": "ending:f5560ceee1",
-  "kind": "ending",
-  "text": "【会期終了まであと1日】\n「教えて！能楽師」\n藤田美術館（大阪府）\n12/28（月）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/f5560ceee1.html?utm_source=x&utm_medium=social&utm_campaign=ending"
+  "key": "free:Q3297759:2027-01-04",
+  "museum": "Q3297759",
+  "kind": "free",
+  "text": "【明日は無料】石川県立美術館（石川県）\n常設展 無料開放日：毎月第1月曜は無料\n1/4（月） 09:30–18:00\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q3297759.html?utm_source=x&utm_medium=social&utm_campaign=free"
  },
  {
   "no": 3,
-  "at": "2026-12-28T12:00:00+09:00",
+  "at": "2027-01-04T12:00:00+09:00",
   "slot": "noon",
-  "key": "promo:4",
+  "key": "promo:0",
   "museum": null,
   "kind": "promo",
-  "text": "「行きたい」「行った」を館ごとに記録して、スマホと同期できます。\nホーム画面に追加すればアプリのように使えます。\n\n#美術館 #アート好きな人と繋がりたい\nhttps://riku1128-tong.github.io/museum-watch/?utm_source=x&utm_medium=social&utm_campaign=promo"
+  "text": "今日開いている美術館、何時まで開いているか、入館料、開催中の展覧会。\n全国の美術館を毎週調べて、1 ページにまとめています。\n\n#美術館 #展覧会\nhttps://riku1128-tong.github.io/museum-watch/?utm_source=x&utm_medium=social&utm_campaign=promo"
  },
  {
   "no": 4,
-  "at": "2026-12-28T19:00:00+09:00",
+  "at": "2027-01-04T19:00:00+09:00",
   "slot": "evening",
-  "museum": "Q17211727",
-  "key": "ending:dd50f152c3",
+  "museum": "Q148543",
+  "key": "ending:ae699a72a0",
   "kind": "ending",
-  "text": "【会期終了まであと6日】\n「西山美術館創業20周年記念特別企画展　篆刻の美」\n西山美術館（東京都）\n1/3（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/dd50f152c3.html?utm_source=x&utm_medium=social&utm_campaign=ending"
+  "text": "【会期終了まであと7日】\n「特別展「卑弥呼の鏡 ―三角縁神獣鏡がヤマト王権をつくった―」」\n九州国立博物館（福岡県）\n1/11（月）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/ae699a72a0.html?utm_source=x&utm_medium=social&utm_campaign=ending"
  },
  {
   "no": 5,
-  "at": "2026-12-29T12:00:00+09:00",
+  "at": "2027-01-05T12:00:00+09:00",
   "slot": "noon",
-  "museum": "Q147312",
-  "key": "ex:a0944043e6",
-  "kind": "new",
-  "text": "【開催中】\n「新たに修理された文化財」\n奈良国立博物館（奈良県）\n1/17（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/a0944043e6.html?utm_source=x&utm_medium=social&utm_campaign=new"
+  "museum": "Q11445098",
+  "key": "ending:64dc9dbe77",
+  "kind": "ending",
+  "text": "【会期終了まであと1日】\n「第23回 新春造形まつり 児童生徒作品展」\n奈良市美術館（奈良県）\n1/6（水）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/64dc9dbe77.html?utm_source=x&utm_medium=social&utm_campaign=ending"
  },
  {
   "no": 6,
-  "at": "2026-12-29T19:00:00+09:00",
+  "at": "2027-01-05T19:00:00+09:00",
   "slot": "evening",
-  "museum": "Q22118199",
-  "key": "ending:99580701e4",
-  "kind": "ending",
-  "text": "【会期終了まであと7日】\n「ラブ! ヴァンガード!! 前衛を愛した、あるコレクターの眼　―草間彌生、ヘイター and more」\n奥田元宋・小由女美術館（広島県）\n1/5（火）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/99580701e4.html?utm_source=x&utm_medium=social&utm_campaign=ending"
+  "key": "free:Q11364291:2027-01-06",
+  "museum": "Q11364291",
+  "kind": "free",
+  "text": "【明日は無料】中山道広重美術館（岐阜県）\n無料開放日：2027年3月末まで毎週水・金曜日は観覧料無料\n1/6（水） 09:30–17:00\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q11364291.html?utm_source=x&utm_medium=social&utm_campaign=free"
  },
  {
   "no": 7,
-  "at": "2026-12-30T12:00:00+09:00",
+  "at": "2027-01-06T12:00:00+09:00",
   "slot": "noon",
-  "museum": "Q3298581",
-  "key": "ex:3f50efc092",
+  "museum": "Q11402997",
+  "key": "ex:564bfb0c58",
   "kind": "new",
-  "text": "【開催中】\n「トーベとムーミン展 ～とっておきのものを探しに～」\n岩手県立美術館（岩手県）\n2/28（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/3f50efc092.html?utm_source=x&utm_medium=social&utm_campaign=new"
+  "text": "【開催中】\n「ももちゃん芸術祭2027　みて、しゃべって、すきになる！」\n北海道立釧路芸術館（北海道）\n3/7（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/564bfb0c58.html?utm_source=x&utm_medium=social&utm_campaign=new"
  },
  {
   "no": 8,
-  "at": "2026-12-30T19:00:00+09:00",
+  "at": "2027-01-06T19:00:00+09:00",
   "slot": "evening",
-  "museum": "Q843638",
-  "key": "ending:d046dca968",
+  "museum": "Q1362629",
+  "key": "ending:a87ceacc25",
   "kind": "ending",
-  "text": "【会期終了まであと4日】\n「伊豆の仏像　PART１」\nMOA美術館（静岡県）\n1/3（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/d046dca968.html?utm_source=x&utm_medium=social&utm_campaign=ending"
+  "text": "【会期終了まであと5日】\n「小企画展 劇場をめぐるイメージ―ドラクロワ、ドーミエからトゥールーズ=ロートレック、クリンガーまで」\n国立西洋美術館（東京都）\n1/11（月）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/a87ceacc25.html?utm_source=x&utm_medium=social&utm_campaign=ending"
  },
  {
   "no": 9,
-  "at": "2026-12-31T12:00:00+09:00",
+  "at": "2027-01-07T12:00:00+09:00",
   "slot": "noon",
-  "museum": "Q38266963",
-  "key": "ex:2e7a542940",
+  "museum": "wp-b7d54a4b",
+  "key": "ex:60ae76581a",
   "kind": "new",
-  "text": "【開催中】\n「横手市増田まんが美術館 原画収蔵記念展 花村えい子の画とことば」\n横手市増田まんが美術館（秋田県）\n4/23（金）まで\n代表作「霧のなかの少女」をはじめ、繊細な線が光る原稿やイラストを展示。\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/2e7a542940.html?utm_source=x&utm_medium=social&utm_campaign=new"
+  "text": "【開催中】\n「令和8年度 石神の丘美術館 岩手町 小中学校・高校 絵画コンクール作品展」\n岩手県立石神の丘美術館（岩手県）\n1/24（日）まで\n応募のあった児童・生徒の絵261点をすべて展示。町の子どもたちの目で見た風景が並ぶ。観覧無料。\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/60ae76581a.html?utm_source=x&utm_medium=social&utm_campaign=new"
  },
  {
   "no": 10,
-  "at": "2026-12-31T19:00:00+09:00",
+  "at": "2027-01-07T19:00:00+09:00",
   "slot": "evening",
-  "museum": "Q11624739",
-  "key": "ex:709bd69deb",
-  "kind": "new",
-  "text": "【開催中】\n「佐藤隆春新春特別展2027」\n藤田喬平ガラス美術館（宮城県）\n1/11（月）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/709bd69deb.html?utm_source=x&utm_medium=social&utm_campaign=new"
+  "museum": "Q1359908",
+  "key": "ending:12e228ef57",
+  "kind": "ending",
+  "text": "【会期終了まであと4日】\n「竹久夢二　時代を創る表現者」\n東京国立近代美術館（東京都）\n1/11（月）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/12e228ef57.html?utm_source=x&utm_medium=social&utm_campaign=ending"
  },
  {
   "no": 11,
-  "at": "2027-01-01T12:00:00+09:00",
+  "at": "2027-01-08T12:00:00+09:00",
   "slot": "noon",
-  "museum": "Q104636664",
-  "key": "ex:8d47a5b266",
+  "museum": "Q653433",
+  "key": "ex:b92619934b",
   "kind": "new",
-  "text": "【開催中】\n「開運 FUJISANTEN　もっと！富士山を知ろう。」\n掛川市二の丸美術館（静岡県）\n2/28（日）まで\n富士山を題材にした芸術作品を鑑賞しながら、なぜ私たちは富士山を見ると心が満たされるのかを探る企画。新年の開運祈願を兼ねて訪れたい展覧会。\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/8d47a5b266.html?utm_source=x&utm_medium=social&utm_campaign=new"
+  "text": "【開催中】\n「ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」」\n東京国立博物館（東京都）\n4/4（日）まで\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/b92619934b.html?utm_source=x&utm_medium=social&utm_campaign=new"
  },
  {
   "no": 12,
-  "at": "2027-01-01T19:00:00+09:00",
+  "at": "2027-01-08T19:00:00+09:00",
   "slot": "evening",
-  "key": "free:Q1649688:2027-01-02",
-  "museum": "Q1649688",
+  "key": "free:Q1055037:2027-01-09",
+  "museum": "Q1055037",
   "kind": "free",
-  "text": "【明日は無料】東京都現代美術館（東京都）\n常設展 無料開放日：お正月開館（MOTコレクション展無料）\n1/2（土） 10:00–18:00\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q1649688.html?utm_source=x&utm_medium=social&utm_campaign=free"
+  "text": "【明日は無料】国立国際美術館（大阪府）\n常設展 無料開放日：コレクション展 無料観覧日（土曜）\n1/9（土） 10:00–17:00\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q1055037.html?utm_source=x&utm_medium=social&utm_campaign=free"
  },
  {
   "no": 13,
-  "at": "2027-01-02T12:00:00+09:00",
+  "at": "2027-01-09T12:00:00+09:00",
   "slot": "noon",
-  "key": "free:Q11586039:2027-01-02",
-  "museum": "Q11586039",
+  "key": "free:Q11564683:2027-01-09",
+  "museum": "Q11564683",
   "kind": "free",
-  "text": "【今日は無料】石川県能登島ガラス美術館（石川県）\n無料開放日：ガラ美に初もうで 入館無料デー\n1/2（土） 09:00–16:30\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q11586039.html?utm_source=x&utm_medium=social&utm_campaign=free"
+  "text": "【今日は無料】滋賀県立美術館（滋賀県）\n常設展 無料開放日：フリーサタデー（常設展無料）\n1/9（土） 09:30–17:00\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q11564683.html?utm_source=x&utm_medium=social&utm_campaign=free"
  },
  {
   "no": 14,
-  "at": "2027-01-02T19:00:00+09:00",
+  "at": "2027-01-09T19:00:00+09:00",
   "slot": "evening",
-  "museum": "wp-62e6ed51",
-  "key": "ex:6368b98f44",
-  "kind": "new",
-  "text": "【開催中】\n「茨城県立笠間陶芸大学校10周年記念展 笠間陶芸大学校の10年と現代陶芸」\n茨城県陶芸美術館（茨城県）\n3/7（日）まで\n卒業生たちの多彩な作品を一堂に集め、笠間から広がる現代陶芸の「いま」を作家の成長とともにたどれる開校10周年の記念展\n\n#展覧会 #美術館\nhttps://riku1128-tong.github.io/museum-watch/e/6368b98f44.html?utm_source=x&utm_medium=social&utm_campaign=new"
+  "key": "free:Q1362629:2027-01-10",
+  "museum": "Q1362629",
+  "kind": "free",
+  "text": "【明日は無料】国立西洋美術館（東京都）\n常設展 無料開放日：毎月第2日曜日（Kawasaki Free Sunday）\n1/10（日） 09:30–17:30\n\n#美術館 #無料開放\nhttps://riku1128-tong.github.io/museum-watch/m/Q1362629.html?utm_source=x&utm_medium=social&utm_campaign=free"
  }
 ]

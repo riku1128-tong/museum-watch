@@ -1,7 +1,7 @@
 {
   "id": "Q3330163",
-  "checked_at": "2026-12-25T09:00:00+09:00",
-  "check_mode": "full",
+  "checked_at": "2027-01-02T09:00:00+09:00",
+  "check_mode": "light",
   "operating_status": "operating",
   "status_note": null,
   "official_url": "https://faam.city.fukuoka.lg.jp/",
@@ -80,6 +80,61 @@
       "url": "https://faam.city.fukuoka.lg.jp/exhibition/26081/",
       "kind": "collection",
       "summary": "アジアギャラリーでの東南アジア編",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "九州産業大学 芸術学部 映像メディア専攻3年　『回展』",
+      "start": "2027-01-07",
+      "end": "2027-01-12",
+      "url": "https://faam.city.fukuoka.lg.jp/exhibition/28083/",
+      "kind": "other",
+      "summary": "交流ギャラリー（8階）で開く大学3年生の展示",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "Ryota　Otsubo　写真展　ORIGIN ー私はなぜ、この景色を撮るのかー",
+      "start": "2027-01-14",
+      "end": "2027-01-19",
+      "url": "https://faam.city.fukuoka.lg.jp/exhibition/28163/",
+      "kind": "other",
+      "summary": "交流ギャラリー（8階）で開く写真展",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "松村明　写真展　100の憶い/長崎・閃光",
+      "start": "2027-01-21",
+      "end": "2027-01-26",
+      "url": "https://faam.city.fukuoka.lg.jp/exhibition/28176/",
+      "kind": "other",
+      "summary": "交流ギャラリー（8階）で開く写真展",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "令和8年度　博多区文化・芸術展",
+      "start": "2027-01-28",
+      "end": "2027-02-02",
+      "url": "https://faam.city.fukuoka.lg.jp/exhibition/28181/",
+      "kind": "other",
+      "summary": "交流ギャラリー（8階）で開く博多区の文化・芸術展",
+      "recommend": null,
+      "admission": null,
+      "adult_price": null
+    },
+    {
+      "title": "Kende Works 2026 卒展。　令和8年度卒業設計・卒業制作・修士作品展",
+      "start": "2027-02-04",
+      "end": "2027-02-09",
+      "url": "https://faam.city.fukuoka.lg.jp/exhibition/28156/",
+      "kind": "other",
+      "summary": "交流ギャラリー（8階）で開く卒業設計・卒業制作・修士作品展",
       "recommend": null,
       "admission": null,
       "adult_price": null
